@@ -2,6 +2,8 @@
 
 > **An end-to-end Machine Learning pipeline and interactive Streamlit web application designed to predict customer churn risk across multiple subscription-based industries (Telecom & Streaming).**
 
+🚀 **Live App Demo**: [https://churnpredictor53.streamlit.app/](https://churnpredictor53.streamlit.app/)
+
 ---
 
 ## 📌 Problem Statement
