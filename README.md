@@ -124,5 +124,5 @@ Customer-Churn-Prediction-System/
 ## 👨‍💻 Credit & Author
 
 Developed by **Shaariff Mujtaba Bhatti**  
-*Data Science Intern at TNG (The Next Generation / TNG Network)*  
+*Data Science Intern at TNG (Tech Net Group)*  
 * GitHub: [@Shaariff53](https://github.com/Shaariff53)
