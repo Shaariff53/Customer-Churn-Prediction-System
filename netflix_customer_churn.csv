@@ -1,0 +1,1001 @@
+customer_id,age,gender,subscription_type,watch_hours,last_login_days,region,device,monthly_fee,payment_method,number_of_profiles,avg_watch_time_per_day,favorite_genre,churned
+CUST_0001,56,Female,Standard,143.2,30,Africa,Mobile,19.99,Crypto,2,2.5,Comedy,0
+CUST_0002,69,Female,Basic,27.4,84,Europe,Mobile,14.99,Credit Card,6,0.41,Documentary,0
+CUST_0003,46,Male,Premium,23.7,83,South America,Laptop,9.99,Credit Card,4,1.69,Documentary,0
+CUST_0004,32,Female,Standard,137.7,21,Oceania,Tablet,9.99,PayPal,2,1.6,Romance,0
+CUST_0005,60,Female,Premium,56.2,3,Asia,Tablet,14.99,Debit Card,3,4.09,Romance,0
+CUST_0006,25,Female,Basic,6.2,12,North America,Tablet,9.99,Debit Card,5,0.62,Horror,0
+CUST_0007,38,Male,Standard,2.2,44,Oceania,Desktop,19.99,Gift Card,6,4.07,Drama,0
+CUST_0008,56,Male,Standard,41.6,41,North America,Mobile,14.99,Crypto,6,3.41,Action,0
+CUST_0009,36,Male,Premium,133.1,48,South America,Tablet,9.99,Credit Card,3,3.72,Romance,0
+CUST_0010,40,Female,Basic,93.0,19,Asia,Desktop,9.99,Gift Card,2,2.27,Comedy,1
+CUST_0011,28,Female,Basic,56.3,76,Europe,Laptop,14.99,Gift Card,1,3.46,Comedy,0
+CUST_0012,28,Female,Premium,7.5,80,Europe,Tablet,9.99,Credit Card,4,3.12,Comedy,0
+CUST_0013,41,Male,Standard,14.7,53,Asia,Tablet,14.99,Debit Card,5,3.89,Sci-Fi,0
+CUST_0014,70,Female,Basic,104.2,35,North America,Desktop,9.99,Crypto,1,2.34,Romance,0
+CUST_0015,53,Male,Basic,10.1,0,South America,Mobile,19.99,Debit Card,1,2.47,Romance,1
+CUST_0016,57,Male,Premium,16.3,14,Oceania,Laptop,9.99,Gift Card,3,3.29,Comedy,0
+CUST_0017,41,Male,Basic,6.9,76,Asia,Tablet,9.99,Crypto,2,0.72,Romance,0
+CUST_0018,20,Female,Standard,56.4,16,Africa,Mobile,14.99,PayPal,6,2.29,Sci-Fi,0
+CUST_0019,39,Male,Premium,144.1,23,North America,Laptop,9.99,Gift Card,6,4.87,Action,0
+CUST_0020,70,Female,Basic,15.7,57,Europe,TV,14.99,Debit Card,3,0.38,Action,0
+CUST_0021,19,Female,Standard,32.3,71,Asia,TV,19.99,Debit Card,2,1.72,Horror,0
+CUST_0022,41,Male,Basic,50.3,90,Europe,Laptop,14.99,Debit Card,3,1.71,Drama,0
+CUST_0023,61,Female,Basic,376.8,22,North America,Desktop,14.99,Credit Card,6,3.24,Action,0
+CUST_0024,47,Male,Premium,5.5,45,Europe,Laptop,9.99,Gift Card,1,0.71,Horror,0
+CUST_0025,55,Male,Premium,34.5,71,Asia,Laptop,19.99,Crypto,4,3.22,Documentary,0
+CUST_0026,19,Male,Standard,24.3,7,North America,Desktop,14.99,Debit Card,2,0.66,Drama,0
+CUST_0027,38,Male,Standard,100.4,58,Africa,Desktop,9.99,Debit Card,5,0.66,Action,0
+CUST_0028,50,Female,Basic,32.3,89,Asia,Mobile,9.99,Credit Card,5,3.7,Sci-Fi,0
+CUST_0029,29,Male,Basic,5.9,58,Oceania,Mobile,14.99,Crypto,1,1.76,Documentary,0
+CUST_0030,39,Female,Basic,50.3,12,South America,Desktop,9.99,Gift Card,3,4.89,Horror,0
+CUST_0031,61,Female,Basic,73.7,38,Asia,TV,14.99,PayPal,3,0.38,Action,0
+CUST_0032,42,Female,Basic,0.1,27,North America,TV,14.99,Credit Card,6,2.34,Action,0
+CUST_0033,66,Female,Basic,97.9,88,South America,Laptop,14.99,Gift Card,1,0.74,Romance,0
+CUST_0034,44,Female,Basic,10.3,60,Asia,Tablet,19.99,PayPal,6,1.89,Documentary,1
+CUST_0035,59,Male,Basic,40.2,15,Africa,Laptop,14.99,Debit Card,6,4.99,Action,0
+CUST_0036,45,Male,Standard,26.9,1,Africa,Laptop,9.99,Debit Card,5,4.47,Comedy,0
+CUST_0037,33,Female,Premium,63.6,81,Oceania,Tablet,19.99,Crypto,6,0.43,Sci-Fi,0
+CUST_0038,32,Female,Basic,23.2,16,Europe,Desktop,9.99,PayPal,6,2.9,Romance,1
+CUST_0039,64,Male,Premium,101.9,29,South America,TV,19.99,Debit Card,5,3.31,Romance,0
+CUST_0040,68,Female,Premium,65.6,12,North America,Laptop,19.99,Debit Card,3,1.21,Action,1
+CUST_0041,61,Male,Basic,52.2,81,North America,Tablet,19.99,Crypto,2,0.9,Sci-Fi,1
+CUST_0042,69,Female,Premium,79.5,12,Europe,Mobile,19.99,Gift Card,4,4.54,Romance,0
+CUST_0043,20,Male,Standard,70.1,42,Africa,Laptop,9.99,Debit Card,6,4.85,Drama,1
+CUST_0044,54,Male,Standard,1.8,84,Africa,TV,14.99,Credit Card,2,4.96,Documentary,0
+CUST_0045,68,Male,Basic,25.1,20,Asia,Desktop,9.99,Credit Card,5,3.99,Drama,1
+CUST_0046,24,Female,Standard,133.5,54,Oceania,Laptop,14.99,Gift Card,2,3.38,Horror,0
+CUST_0047,38,Female,Basic,6.7,80,South America,Laptop,9.99,PayPal,4,1.86,Drama,0
+CUST_0048,26,Male,Standard,66.8,39,Oceania,Tablet,19.99,Crypto,2,1.02,Sci-Fi,0
+CUST_0049,56,Female,Standard,183.6,82,Oceania,Mobile,19.99,Credit Card,2,0.58,Comedy,1
+CUST_0050,35,Male,Standard,2.7,14,Asia,Mobile,14.99,Credit Card,2,3.53,Romance,0
+CUST_0051,21,Female,Standard,57.3,72,Oceania,Desktop,14.99,Gift Card,2,3.97,Sci-Fi,0
+CUST_0052,42,Male,Standard,31.6,51,Europe,TV,9.99,PayPal,1,4.17,Romance,0
+CUST_0053,31,Male,Basic,43.3,73,Asia,Desktop,14.99,PayPal,6,4.59,Comedy,0
+CUST_0054,67,Female,Basic,4.5,52,Europe,Laptop,9.99,Gift Card,5,4.42,Romance,0
+CUST_0055,26,Other,Premium,2.2,86,Asia,Laptop,14.99,Credit Card,4,5.0,Drama,0
+CUST_0056,43,Female,Basic,55.0,51,Oceania,Mobile,14.99,Crypto,5,1.37,Horror,0
+CUST_0057,70,Female,Basic,86.7,29,Europe,TV,14.99,Credit Card,1,3.86,Action,0
+CUST_0058,19,Female,Basic,76.2,32,Europe,Tablet,19.99,PayPal,1,3.02,Comedy,0
+CUST_0059,37,Male,Basic,39.2,56,Europe,TV,19.99,Credit Card,1,1.45,Drama,0
+CUST_0060,45,Other,Premium,5.3,51,Asia,Laptop,9.99,Crypto,6,4.91,Sci-Fi,0
+CUST_0061,64,Female,Standard,58.2,8,North America,Tablet,14.99,Debit Card,1,4.51,Drama,1
+CUST_0062,24,Female,Premium,13.8,53,Oceania,TV,9.99,Credit Card,2,0.82,Drama,0
+CUST_0063,61,Female,Standard,121.0,0,Europe,TV,14.99,Gift Card,5,0.33,Action,1
+CUST_0064,25,Female,Standard,91.1,43,South America,Tablet,19.99,Debit Card,3,3.5,Documentary,0
+CUST_0065,64,Female,Basic,61.8,74,North America,Laptop,19.99,Gift Card,4,3.1,Romance,0
+CUST_0066,52,Male,Standard,148.6,79,South America,TV,14.99,Gift Card,1,4.69,Romance,0
+CUST_0067,31,Female,Basic,1.6,8,Oceania,Tablet,14.99,Gift Card,5,1.32,Sci-Fi,1
+CUST_0068,34,Male,Premium,66.6,31,Oceania,Laptop,19.99,Credit Card,1,0.61,Horror,0
+CUST_0069,53,Other,Premium,20.0,14,Europe,Tablet,19.99,PayPal,6,1.44,Sci-Fi,0
+CUST_0070,67,Female,Basic,118.3,11,Europe,Tablet,9.99,Debit Card,1,0.29,Documentary,0
+CUST_0071,57,Male,Premium,15.5,77,Asia,TV,19.99,Crypto,1,0.37,Romance,0
+CUST_0072,21,Female,Premium,64.5,56,North America,Laptop,14.99,PayPal,1,4.59,Horror,1
+CUST_0073,19,Female,Standard,105.0,7,North America,TV,9.99,Credit Card,1,1.89,Sci-Fi,0
+CUST_0074,23,Female,Basic,2.1,71,Europe,Desktop,14.99,Gift Card,4,2.17,Horror,0
+CUST_0075,59,Female,Standard,25.3,26,Oceania,Desktop,9.99,Crypto,5,0.29,Drama,0
+CUST_0076,21,Male,Standard,71.8,61,Europe,Laptop,14.99,Debit Card,6,1.5,Comedy,0
+CUST_0077,46,Female,Basic,30.3,11,Oceania,Tablet,19.99,PayPal,1,4.06,Drama,0
+CUST_0078,35,Female,Basic,15.5,64,Oceania,TV,14.99,PayPal,1,3.15,Action,0
+CUST_0079,43,Male,Premium,12.4,41,Europe,TV,9.99,Crypto,1,3.82,Romance,1
+CUST_0080,61,Female,Basic,7.1,61,Africa,Laptop,14.99,Credit Card,1,2.35,Horror,0
+CUST_0081,51,Male,Standard,97.3,10,North America,Laptop,9.99,Debit Card,2,1.69,Sci-Fi,1
+CUST_0082,27,Male,Premium,42.8,42,South America,Desktop,14.99,Crypto,2,2.52,Comedy,0
+CUST_0083,53,Female,Premium,4.0,16,Oceania,Mobile,19.99,Gift Card,3,1.75,Sci-Fi,0
+CUST_0084,31,Female,Basic,24.1,31,Oceania,Laptop,19.99,Debit Card,1,4.23,Romance,0
+CUST_0085,48,Male,Premium,22.9,84,Africa,Mobile,14.99,PayPal,3,1.63,Horror,0
+CUST_0086,65,Female,Basic,10.0,84,South America,Laptop,14.99,Crypto,4,3.37,Horror,0
+CUST_0087,32,Male,Basic,28.6,39,Asia,Tablet,14.99,PayPal,3,0.86,Drama,0
+CUST_0088,25,Male,Standard,20.2,22,Africa,Tablet,9.99,PayPal,5,3.5,Comedy,0
+CUST_0089,31,Male,Basic,20.9,55,South America,Desktop,14.99,PayPal,2,4.58,Comedy,0
+CUST_0090,40,Male,Basic,67.2,5,Africa,Desktop,14.99,Credit Card,2,3.12,Romance,0
+CUST_0091,57,Male,Standard,12.6,85,Oceania,Mobile,9.99,PayPal,1,2.89,Horror,0
+CUST_0092,38,Female,Basic,51.3,49,North America,Laptop,19.99,Gift Card,1,4.81,Comedy,0
+CUST_0093,33,Female,Basic,42.3,36,Africa,TV,14.99,Gift Card,4,3.21,Comedy,0
+CUST_0094,62,Male,Standard,42.0,63,Asia,Desktop,14.99,Debit Card,6,1.45,Sci-Fi,0
+CUST_0095,35,Female,Premium,54.4,53,Europe,TV,19.99,PayPal,4,1.6,Romance,0
+CUST_0096,64,Female,Standard,39.7,71,South America,TV,19.99,PayPal,5,3.59,Drama,1
+CUST_0097,70,Male,Basic,105.7,48,Africa,Laptop,9.99,Crypto,1,3.73,Sci-Fi,1
+CUST_0098,41,Female,Standard,56.3,10,Africa,Mobile,14.99,Credit Card,1,1.66,Sci-Fi,0
+CUST_0099,43,Other,Basic,39.6,87,Asia,Laptop,14.99,Debit Card,4,1.86,Documentary,0
+CUST_0100,42,Male,Basic,88.5,48,North America,Desktop,9.99,PayPal,4,4.96,Action,0
+CUST_0101,62,Male,Premium,46.6,20,Africa,TV,19.99,Crypto,4,0.69,Documentary,1
+CUST_0102,58,Female,Basic,17.2,65,Africa,Laptop,9.99,Credit Card,2,2.14,Comedy,0
+CUST_0103,46,Female,Basic,11.6,62,North America,Laptop,19.99,Debit Card,3,0.5,Horror,0
+CUST_0104,32,Male,Standard,8.3,82,Asia,Laptop,9.99,Debit Card,3,4.14,Action,0
+CUST_0105,62,Female,Standard,114.9,27,South America,Desktop,19.99,PayPal,1,0.64,Action,0
+CUST_0106,18,Female,Standard,61.9,16,South America,Mobile,9.99,Debit Card,2,3.44,Horror,0
+CUST_0107,42,Female,Basic,138.5,5,Africa,Laptop,19.99,Crypto,4,0.47,Action,0
+CUST_0108,24,Female,Basic,46.2,18,North America,Desktop,19.99,Debit Card,1,3.43,Horror,0
+CUST_0109,26,Female,Basic,32.1,55,Africa,TV,19.99,Gift Card,2,4.25,Action,0
+CUST_0110,41,Male,Basic,3.1,27,Europe,Tablet,19.99,Crypto,5,2.11,Sci-Fi,0
+CUST_0111,18,Male,Standard,55.7,65,South America,Desktop,19.99,Credit Card,6,2.71,Romance,0
+CUST_0112,61,Female,Premium,43.6,37,Oceania,Tablet,14.99,Credit Card,2,2.13,Romance,0
+CUST_0113,25,Female,Standard,231.3,36,Europe,Laptop,19.99,PayPal,1,1.64,Documentary,1
+CUST_0114,41,Male,Premium,13.7,67,Africa,Laptop,14.99,PayPal,3,4.06,Sci-Fi,0
+CUST_0115,28,Female,Standard,37.8,85,Asia,Desktop,19.99,Gift Card,4,1.51,Action,0
+CUST_0116,68,Female,Standard,52.6,89,South America,Tablet,14.99,Credit Card,6,3.67,Drama,0
+CUST_0117,34,Male,Basic,51.7,48,Oceania,Laptop,14.99,Credit Card,5,1.19,Horror,1
+CUST_0118,25,Female,Standard,41.2,42,Europe,TV,9.99,Credit Card,6,1.4,Sci-Fi,1
+CUST_0119,52,Female,Standard,75.0,35,South America,Mobile,19.99,Credit Card,6,1.82,Action,0
+CUST_0120,52,Female,Basic,11.5,57,North America,Mobile,9.99,Debit Card,2,3.03,Romance,0
+CUST_0121,50,Female,Basic,64.7,12,Asia,Laptop,9.99,Crypto,1,2.38,Romance,0
+CUST_0122,22,Male,Premium,48.3,51,Europe,Tablet,19.99,Crypto,1,3.78,Horror,0
+CUST_0123,59,Female,Basic,113.2,57,North America,Laptop,9.99,Gift Card,6,1.23,Drama,0
+CUST_0124,56,Male,Basic,93.9,31,Africa,Tablet,19.99,Debit Card,4,0.25,Action,1
+CUST_0125,58,Male,Standard,18.9,80,North America,TV,9.99,Credit Card,1,3.93,Action,0
+CUST_0126,45,Female,Premium,16.2,59,Europe,Tablet,19.99,Credit Card,6,4.14,Drama,1
+CUST_0127,24,Male,Standard,199.9,82,Europe,Laptop,19.99,PayPal,1,0.49,Drama,1
+CUST_0128,26,Male,Standard,37.5,57,Africa,TV,19.99,PayPal,4,3.13,Drama,0
+CUST_0129,25,Female,Basic,118.4,55,North America,Desktop,14.99,Gift Card,5,2.02,Romance,1
+CUST_0130,29,Male,Standard,8.9,27,North America,Mobile,9.99,Credit Card,6,4.01,Horror,0
+CUST_0131,51,Male,Basic,51.5,0,Africa,Laptop,14.99,Gift Card,3,4.4,Sci-Fi,0
+CUST_0132,50,Female,Premium,83.0,41,North America,Laptop,9.99,Debit Card,3,4.28,Drama,0
+CUST_0133,65,Female,Standard,147.2,81,South America,Laptop,9.99,Crypto,6,3.93,Horror,0
+CUST_0134,40,Male,Basic,20.6,47,Africa,TV,9.99,Credit Card,2,1.49,Documentary,0
+CUST_0135,41,Female,Basic,64.5,39,Asia,Desktop,14.99,Debit Card,5,4.1,Action,0
+CUST_0136,54,Female,Basic,38.7,62,Europe,Tablet,9.99,Credit Card,2,2.76,Action,0
+CUST_0137,52,Female,Basic,3.1,75,Asia,Desktop,14.99,PayPal,3,0.45,Comedy,0
+CUST_0138,61,Female,Basic,58.6,71,South America,TV,19.99,Gift Card,4,2.39,Documentary,0
+CUST_0139,57,Other,Standard,58.6,87,South America,Laptop,9.99,PayPal,6,4.72,Sci-Fi,1
+CUST_0140,39,Female,Standard,133.4,79,Oceania,Mobile,9.99,Crypto,1,4.46,Drama,0
+CUST_0141,44,Female,Basic,34.4,3,Oceania,Laptop,19.99,PayPal,3,0.69,Drama,0
+CUST_0142,52,Female,Basic,13.1,37,Oceania,Tablet,19.99,Credit Card,5,3.77,Sci-Fi,0
+CUST_0143,18,Male,Basic,2.3,26,Africa,Mobile,9.99,PayPal,3,4.07,Romance,0
+CUST_0144,52,Male,Premium,26.9,8,North America,Laptop,19.99,Credit Card,5,1.5,Documentary,0
+CUST_0145,54,Female,Basic,18.0,15,South America,Mobile,14.99,Crypto,5,2.46,Drama,0
+CUST_0146,64,Female,Standard,71.6,55,Asia,Desktop,14.99,PayPal,6,3.61,Comedy,0
+CUST_0147,31,Female,Premium,21.9,75,Asia,TV,9.99,Gift Card,5,2.31,Horror,0
+CUST_0148,20,Male,Standard,148.9,30,Asia,Laptop,14.99,Gift Card,2,0.74,Action,1
+CUST_0149,18,Female,Premium,163.9,87,Asia,Tablet,14.99,Gift Card,4,3.59,Documentary,0
+CUST_0150,22,Male,Basic,48.5,13,Oceania,Desktop,9.99,PayPal,3,4.58,Action,0
+CUST_0151,43,Male,Premium,132.0,24,Asia,Laptop,19.99,PayPal,4,3.33,Horror,0
+CUST_0152,31,Female,Basic,71.5,33,North America,Desktop,9.99,PayPal,1,3.91,Documentary,0
+CUST_0153,56,Female,Basic,39.6,66,Oceania,Tablet,14.99,Credit Card,3,1.92,Horror,0
+CUST_0154,44,Female,Standard,9.9,23,Asia,Laptop,9.99,Crypto,4,1.08,Drama,0
+CUST_0155,26,Female,Premium,30.7,72,Africa,Tablet,9.99,Gift Card,4,3.29,Sci-Fi,0
+CUST_0156,32,Male,Premium,41.1,25,Europe,Mobile,14.99,Credit Card,6,1.77,Drama,0
+CUST_0157,32,Female,Basic,99.7,19,Europe,Tablet,14.99,Gift Card,6,4.33,Sci-Fi,0
+CUST_0158,43,Male,Basic,32.8,63,Europe,Mobile,9.99,Credit Card,1,0.79,Drama,1
+CUST_0159,59,Female,Premium,114.0,9,Oceania,Laptop,14.99,PayPal,5,2.28,Horror,0
+CUST_0160,30,Female,Basic,56.1,82,Asia,Mobile,14.99,Gift Card,3,2.1,Horror,0
+CUST_0161,68,Female,Premium,7.4,66,South America,Laptop,14.99,PayPal,6,4.7,Horror,0
+CUST_0162,49,Female,Premium,264.7,23,South America,Laptop,14.99,Gift Card,3,0.94,Action,0
+CUST_0163,56,Female,Standard,37.5,4,South America,TV,14.99,Debit Card,1,0.25,Horror,0
+CUST_0164,66,Female,Basic,24.9,66,Oceania,Laptop,14.99,Credit Card,6,1.34,Drama,0
+CUST_0165,69,Male,Standard,53.8,57,North America,Mobile,19.99,Debit Card,6,4.14,Comedy,0
+CUST_0166,49,Male,Basic,5.8,26,Africa,TV,9.99,Credit Card,5,1.2,Horror,0
+CUST_0167,21,Male,Premium,50.6,79,Africa,TV,14.99,Crypto,3,1.36,Comedy,0
+CUST_0168,47,Male,Standard,34.5,14,Europe,Laptop,9.99,Gift Card,3,0.82,Sci-Fi,1
+CUST_0169,54,Female,Premium,26.1,34,Europe,Tablet,19.99,Crypto,3,3.63,Drama,0
+CUST_0170,40,Female,Basic,152.9,75,South America,Tablet,14.99,Crypto,5,0.53,Horror,0
+CUST_0171,56,Male,Premium,37.0,52,South America,TV,9.99,Credit Card,6,1.79,Action,1
+CUST_0172,62,Male,Standard,12.4,43,Europe,Laptop,14.99,Debit Card,1,1.56,Action,0
+CUST_0173,32,Male,Basic,30.7,25,Asia,Tablet,14.99,PayPal,3,2.86,Sci-Fi,0
+CUST_0174,60,Female,Basic,125.9,46,North America,Laptop,14.99,Credit Card,4,3.71,Comedy,0
+CUST_0175,46,Female,Standard,9.7,33,North America,Laptop,14.99,PayPal,5,2.76,Romance,0
+CUST_0176,53,Male,Standard,12.0,86,North America,TV,14.99,Crypto,2,4.67,Action,0
+CUST_0177,30,Female,Premium,0.7,49,North America,TV,14.99,PayPal,1,4.77,Action,0
+CUST_0178,49,Female,Basic,0.7,83,Europe,Desktop,14.99,Debit Card,4,1.94,Action,0
+CUST_0179,24,Male,Basic,88.4,11,Africa,Tablet,19.99,Credit Card,3,3.93,Drama,0
+CUST_0180,68,Female,Standard,65.9,86,Europe,Tablet,19.99,Debit Card,2,3.75,Action,0
+CUST_0181,39,Female,Basic,21.9,3,North America,Tablet,14.99,Debit Card,1,4.49,Documentary,1
+CUST_0182,45,Male,Standard,59.9,86,Europe,Mobile,14.99,Credit Card,5,2.35,Horror,0
+CUST_0183,19,Male,Premium,25.1,47,North America,Laptop,19.99,Debit Card,2,2.75,Sci-Fi,0
+CUST_0184,59,Male,Premium,152.8,54,Oceania,TV,19.99,Gift Card,6,2.2,Action,0
+CUST_0185,62,Male,Premium,170.6,0,South America,Tablet,19.99,Gift Card,2,4.28,Romance,0
+CUST_0186,70,Female,Premium,24.9,88,Africa,Desktop,14.99,Gift Card,4,1.3,Romance,0
+CUST_0187,23,Female,Basic,96.3,65,Oceania,Tablet,9.99,PayPal,1,1.35,Action,0
+CUST_0188,45,Male,Standard,74.2,29,Asia,Laptop,9.99,Debit Card,4,1.99,Action,1
+CUST_0189,45,Male,Standard,18.6,2,Europe,Laptop,9.99,Credit Card,4,1.31,Documentary,0
+CUST_0190,61,Male,Premium,13.2,20,Asia,TV,9.99,Credit Card,3,2.89,Action,0
+CUST_0191,61,Male,Basic,30.6,88,Europe,Mobile,14.99,PayPal,5,0.85,Action,0
+CUST_0192,37,Female,Standard,76.0,83,South America,TV,9.99,Credit Card,2,1.74,Horror,0
+CUST_0193,47,Male,Basic,161.2,48,Oceania,Tablet,19.99,Gift Card,1,4.58,Romance,0
+CUST_0194,28,Male,Standard,72.1,85,South America,Desktop,19.99,Debit Card,6,2.16,Documentary,0
+CUST_0195,45,Male,Premium,96.6,84,North America,TV,9.99,Credit Card,5,3.79,Romance,1
+CUST_0196,42,Female,Premium,46.2,61,South America,Mobile,19.99,Credit Card,5,0.74,Documentary,0
+CUST_0197,56,Male,Basic,90.2,37,South America,TV,14.99,Crypto,1,1.39,Romance,0
+CUST_0198,50,Female,Premium,76.7,14,North America,Laptop,9.99,Crypto,5,4.08,Action,0
+CUST_0199,18,Male,Standard,23.7,51,Europe,Tablet,9.99,Crypto,3,3.86,Romance,0
+CUST_0200,44,Female,Basic,40.1,78,North America,Tablet,14.99,Debit Card,5,2.05,Romance,0
+CUST_0201,69,Female,Basic,81.7,45,Oceania,Tablet,19.99,Gift Card,3,4.78,Documentary,1
+CUST_0202,30,Male,Basic,2.4,24,South America,Tablet,14.99,Gift Card,2,4.57,Sci-Fi,1
+CUST_0203,58,Male,Basic,82.5,20,North America,Tablet,14.99,Gift Card,2,4.82,Comedy,0
+CUST_0204,20,Female,Premium,9.8,87,South America,Tablet,19.99,Debit Card,4,2.25,Documentary,0
+CUST_0205,56,Female,Standard,36.1,4,Oceania,Desktop,14.99,Debit Card,3,1.15,Documentary,1
+CUST_0206,23,Male,Premium,82.6,69,Asia,Mobile,19.99,Crypto,6,3.21,Documentary,0
+CUST_0207,25,Female,Basic,14.6,46,Oceania,Tablet,19.99,Credit Card,2,3.49,Drama,0
+CUST_0208,44,Female,Basic,14.1,86,Africa,Mobile,14.99,PayPal,5,0.8,Sci-Fi,0
+CUST_0209,26,Female,Standard,25.8,67,Africa,Tablet,19.99,PayPal,1,3.98,Drama,0
+CUST_0210,54,Male,Basic,112.5,90,Africa,TV,14.99,Credit Card,1,0.29,Drama,0
+CUST_0211,50,Female,Standard,0.0,17,South America,Tablet,19.99,Crypto,3,2.52,Documentary,1
+CUST_0212,68,Male,Premium,115.8,20,Europe,Laptop,9.99,Credit Card,6,1.79,Comedy,1
+CUST_0213,59,Female,Standard,8.4,85,Europe,Desktop,19.99,Credit Card,4,3.75,Documentary,0
+CUST_0214,61,Male,Standard,230.7,22,Europe,TV,19.99,PayPal,5,1.7,Action,0
+CUST_0215,41,Male,Basic,154.9,63,South America,TV,14.99,Crypto,3,4.17,Comedy,1
+CUST_0216,32,Male,Basic,34.1,66,Oceania,Laptop,19.99,Debit Card,1,3.06,Drama,0
+CUST_0217,49,Female,Basic,35.9,39,Europe,Tablet,9.99,PayPal,3,4.01,Romance,0
+CUST_0218,49,Male,Standard,32.8,9,Asia,Desktop,9.99,Debit Card,5,4.95,Romance,0
+CUST_0219,41,Male,Basic,50.5,88,Africa,TV,19.99,Crypto,6,3.46,Sci-Fi,0
+CUST_0220,58,Male,Basic,4.8,51,Oceania,Desktop,19.99,Credit Card,6,4.93,Horror,0
+CUST_0221,69,Female,Standard,1.7,71,Africa,TV,9.99,Gift Card,2,0.34,Sci-Fi,0
+CUST_0222,66,Other,Basic,3.0,74,Europe,Tablet,14.99,Gift Card,5,1.82,Comedy,0
+CUST_0223,66,Male,Basic,29.4,60,Oceania,TV,9.99,Crypto,2,0.72,Drama,1
+CUST_0224,69,Female,Basic,16.1,63,North America,TV,9.99,Gift Card,2,1.46,Comedy,0
+CUST_0225,29,Female,Premium,48.6,4,Asia,Mobile,19.99,Debit Card,2,4.23,Comedy,0
+CUST_0226,56,Female,Standard,244.3,52,Europe,Tablet,19.99,Gift Card,3,0.36,Romance,0
+CUST_0227,19,Male,Standard,24.4,54,Europe,Laptop,9.99,Crypto,1,2.7,Documentary,0
+CUST_0228,20,Male,Basic,42.6,36,Asia,Laptop,14.99,Crypto,6,2.92,Action,0
+CUST_0229,66,Male,Premium,26.9,55,Asia,Tablet,9.99,Debit Card,3,2.89,Horror,0
+CUST_0230,54,Male,Standard,94.0,58,North America,Laptop,9.99,Gift Card,1,2.48,Drama,0
+CUST_0231,66,Male,Basic,116.3,68,Europe,Tablet,14.99,Gift Card,6,3.99,Comedy,0
+CUST_0232,34,Female,Premium,104.9,72,South America,Laptop,9.99,Credit Card,5,0.84,Horror,1
+CUST_0233,66,Male,Basic,183.2,58,Europe,Mobile,9.99,PayPal,6,1.69,Comedy,0
+CUST_0234,19,Male,Standard,1.4,1,Africa,Laptop,19.99,Crypto,6,3.16,Romance,0
+CUST_0235,19,Female,Standard,91.6,64,Oceania,TV,14.99,Credit Card,6,3.52,Action,0
+CUST_0236,45,Male,Basic,69.7,59,Oceania,Tablet,19.99,Crypto,4,2.14,Romance,0
+CUST_0237,40,Female,Premium,13.0,50,Africa,Desktop,19.99,Credit Card,5,4.4,Horror,1
+CUST_0238,54,Female,Standard,156.5,29,Oceania,Desktop,14.99,PayPal,3,2.19,Drama,1
+CUST_0239,49,Male,Standard,8.0,10,Asia,Tablet,14.99,Credit Card,3,2.13,Comedy,0
+CUST_0240,50,Female,Basic,56.9,75,Oceania,Mobile,9.99,Crypto,1,0.37,Action,0
+CUST_0241,18,Female,Basic,12.7,38,Oceania,Laptop,19.99,Gift Card,3,2.85,Romance,0
+CUST_0242,36,Female,Basic,28.2,89,Africa,Mobile,14.99,Crypto,2,3.6,Horror,0
+CUST_0243,19,Female,Premium,63.5,76,North America,Desktop,19.99,Debit Card,6,0.75,Romance,0
+CUST_0244,70,Female,Basic,41.4,71,Oceania,Tablet,19.99,Debit Card,3,1.67,Comedy,0
+CUST_0245,61,Female,Standard,27.9,62,South America,Tablet,14.99,Debit Card,1,3.95,Comedy,1
+CUST_0246,43,Male,Standard,19.8,63,Oceania,Mobile,9.99,Debit Card,1,1.96,Drama,0
+CUST_0247,49,Male,Basic,91.5,60,North America,Mobile,19.99,PayPal,2,1.36,Action,0
+CUST_0248,23,Male,Standard,7.8,53,Africa,Laptop,14.99,Gift Card,1,3.43,Documentary,0
+CUST_0249,49,Female,Basic,28.1,72,North America,TV,9.99,Gift Card,4,1.14,Romance,0
+CUST_0250,21,Male,Premium,117.0,57,Africa,TV,19.99,Crypto,6,4.5,Comedy,0
+CUST_0251,28,Female,Standard,93.5,84,Asia,Laptop,14.99,Credit Card,6,0.71,Horror,0
+CUST_0252,34,Female,Basic,25.6,55,Africa,TV,19.99,Crypto,6,3.59,Romance,0
+CUST_0253,55,Female,Basic,72.0,33,Asia,Desktop,14.99,Crypto,5,2.6,Drama,0
+CUST_0254,41,Other,Standard,86.6,30,Asia,TV,14.99,Crypto,3,4.38,Drama,1
+CUST_0255,22,Female,Premium,109.9,51,Africa,Laptop,19.99,Crypto,4,0.81,Comedy,0
+CUST_0256,69,Female,Standard,39.3,88,South America,TV,19.99,Gift Card,3,3.45,Comedy,0
+CUST_0257,51,Male,Standard,11.4,75,Europe,Tablet,14.99,Credit Card,4,2.95,Comedy,0
+CUST_0258,23,Female,Basic,14.7,0,Africa,Mobile,9.99,Crypto,3,2.5,Sci-Fi,1
+CUST_0259,39,Male,Basic,17.5,54,Oceania,Desktop,19.99,Gift Card,2,2.56,Documentary,0
+CUST_0260,28,Male,Basic,45.0,21,South America,Tablet,14.99,Crypto,1,3.67,Comedy,0
+CUST_0261,65,Female,Standard,1.7,39,South America,Tablet,14.99,Debit Card,1,4.7,Romance,1
+CUST_0262,33,Female,Premium,50.5,0,Oceania,Laptop,9.99,Crypto,2,0.64,Romance,0
+CUST_0263,50,Male,Standard,22.7,64,Europe,Mobile,9.99,Crypto,4,0.29,Sci-Fi,0
+CUST_0264,26,Female,Basic,17.5,62,South America,Mobile,9.99,PayPal,5,4.07,Sci-Fi,0
+CUST_0265,23,Female,Standard,105.8,53,Asia,Desktop,19.99,Debit Card,4,0.72,Action,1
+CUST_0266,33,Female,Premium,30.8,41,Europe,Laptop,14.99,Credit Card,1,4.94,Horror,0
+CUST_0267,46,Female,Standard,5.0,20,Oceania,Desktop,14.99,Crypto,5,3.17,Comedy,0
+CUST_0268,20,Female,Premium,87.7,78,Europe,TV,14.99,Credit Card,3,3.32,Romance,0
+CUST_0269,37,Other,Basic,2.4,80,Africa,Tablet,9.99,Debit Card,5,1.15,Sci-Fi,1
+CUST_0270,53,Female,Basic,64.9,21,Europe,Desktop,14.99,Crypto,4,1.35,Romance,0
+CUST_0271,36,Female,Premium,74.3,37,Asia,Tablet,19.99,PayPal,2,3.36,Romance,0
+CUST_0272,43,Other,Standard,21.7,79,Africa,Laptop,9.99,Gift Card,3,4.57,Sci-Fi,1
+CUST_0273,20,Female,Basic,87.1,7,North America,TV,9.99,PayPal,4,4.92,Documentary,0
+CUST_0274,36,Male,Standard,36.2,61,Oceania,Laptop,9.99,PayPal,3,1.15,Sci-Fi,1
+CUST_0275,37,Male,Premium,31.1,46,Oceania,TV,9.99,Gift Card,5,0.84,Sci-Fi,1
+CUST_0276,49,Male,Standard,2.3,16,Europe,TV,19.99,Gift Card,1,0.47,Horror,1
+CUST_0277,24,Male,Standard,17.1,16,South America,Tablet,14.99,Gift Card,4,4.37,Sci-Fi,0
+CUST_0278,69,Female,Basic,133.7,89,Africa,Laptop,19.99,Crypto,2,1.61,Drama,0
+CUST_0279,58,Female,Standard,24.9,12,North America,Laptop,14.99,Credit Card,5,0.21,Sci-Fi,1
+CUST_0280,50,Female,Standard,39.6,16,Africa,Desktop,19.99,Credit Card,4,1.27,Romance,1
+CUST_0281,57,Male,Premium,38.0,37,Oceania,Laptop,9.99,Gift Card,2,1.83,Comedy,0
+CUST_0282,56,Female,Premium,44.6,80,Africa,Desktop,9.99,PayPal,4,4.96,Romance,1
+CUST_0283,35,Female,Premium,3.2,77,North America,Mobile,19.99,Debit Card,5,2.71,Horror,0
+CUST_0284,57,Female,Basic,22.5,44,South America,Mobile,19.99,Gift Card,4,1.18,Drama,0
+CUST_0285,18,Female,Standard,64.2,5,Europe,Mobile,14.99,PayPal,3,1.81,Sci-Fi,0
+CUST_0286,28,Female,Premium,11.2,34,Asia,Laptop,19.99,PayPal,5,1.79,Documentary,1
+CUST_0287,45,Male,Standard,11.4,13,Africa,Laptop,19.99,Crypto,4,0.29,Action,0
+CUST_0288,42,Female,Premium,0.5,71,Asia,Desktop,14.99,Crypto,1,0.85,Sci-Fi,0
+CUST_0289,67,Male,Premium,28.8,60,Oceania,TV,14.99,Credit Card,4,3.54,Comedy,1
+CUST_0290,40,Male,Standard,107.2,14,Europe,Desktop,14.99,Credit Card,3,0.78,Action,0
+CUST_0291,48,Female,Standard,2.7,53,Europe,Mobile,19.99,Debit Card,2,1.31,Documentary,0
+CUST_0292,47,Male,Basic,10.6,26,Africa,Desktop,14.99,Debit Card,2,1.88,Horror,0
+CUST_0293,59,Female,Basic,18.6,12,South America,TV,9.99,Debit Card,2,3.84,Horror,0
+CUST_0294,52,Male,Standard,65.8,30,Europe,Laptop,9.99,Debit Card,1,3.0,Documentary,0
+CUST_0295,24,Female,Premium,51.2,34,Africa,Desktop,9.99,PayPal,3,3.51,Romance,1
+CUST_0296,33,Male,Basic,26.9,59,Africa,Mobile,19.99,PayPal,5,2.92,Documentary,0
+CUST_0297,43,Other,Basic,71.2,5,Asia,Mobile,9.99,Credit Card,2,3.48,Sci-Fi,1
+CUST_0298,65,Female,Standard,47.0,68,Europe,Laptop,19.99,Crypto,3,0.21,Comedy,0
+CUST_0299,69,Male,Basic,113.2,85,Africa,Desktop,19.99,Crypto,4,4.67,Drama,0
+CUST_0300,66,Female,Basic,85.2,57,Asia,TV,9.99,Gift Card,1,0.73,Sci-Fi,0
+CUST_0301,19,Other,Basic,14.6,48,North America,Laptop,14.99,PayPal,3,2.15,Sci-Fi,0
+CUST_0302,18,Male,Basic,15.8,22,Asia,Desktop,19.99,Debit Card,3,3.9,Sci-Fi,0
+CUST_0303,65,Male,Basic,6.7,88,Asia,Tablet,9.99,Debit Card,5,2.29,Action,0
+CUST_0304,29,Female,Basic,20.5,33,Africa,Mobile,19.99,Gift Card,3,4.74,Action,0
+CUST_0305,22,Female,Standard,384.6,25,Oceania,TV,14.99,Crypto,5,2.44,Horror,0
+CUST_0306,54,Female,Premium,26.0,46,Oceania,TV,14.99,Debit Card,1,4.4,Sci-Fi,0
+CUST_0307,49,Female,Standard,12.5,4,South America,TV,9.99,Crypto,1,4.09,Romance,0
+CUST_0308,26,Male,Standard,71.9,89,Oceania,Mobile,19.99,Gift Card,4,4.91,Horror,1
+CUST_0309,58,Male,Basic,39.1,19,Asia,Desktop,19.99,Crypto,5,4.65,Comedy,0
+CUST_0310,52,Female,Basic,8.1,5,South America,Laptop,19.99,Crypto,5,4.51,Documentary,0
+CUST_0311,36,Male,Standard,24.0,69,Africa,Desktop,19.99,Crypto,2,3.71,Action,1
+CUST_0312,65,Male,Basic,26.8,58,Europe,Laptop,9.99,Debit Card,2,1.96,Sci-Fi,1
+CUST_0313,33,Female,Standard,70.1,63,Asia,TV,14.99,Credit Card,4,0.71,Comedy,0
+CUST_0314,20,Female,Standard,1.0,17,Asia,Desktop,9.99,PayPal,1,3.51,Horror,0
+CUST_0315,37,Female,Standard,15.7,3,South America,TV,19.99,Crypto,6,4.9,Horror,0
+CUST_0316,41,Female,Basic,36.4,16,Africa,Tablet,19.99,Crypto,2,3.69,Action,0
+CUST_0317,50,Female,Basic,15.7,13,North America,TV,14.99,Crypto,3,4.66,Horror,1
+CUST_0318,41,Female,Standard,49.5,77,Asia,TV,19.99,Credit Card,1,4.06,Romance,0
+CUST_0319,69,Female,Basic,32.9,12,North America,Laptop,9.99,Gift Card,6,0.98,Horror,0
+CUST_0320,28,Male,Standard,22.4,6,North America,Tablet,9.99,Debit Card,3,1.4,Drama,1
+CUST_0321,66,Male,Standard,149.0,43,Oceania,TV,14.99,Credit Card,5,1.84,Documentary,0
+CUST_0322,25,Female,Premium,50.0,14,Africa,TV,9.99,Crypto,1,1.01,Horror,0
+CUST_0323,53,Female,Basic,7.0,18,North America,Tablet,9.99,Credit Card,4,2.99,Drama,1
+CUST_0324,55,Male,Premium,41.1,62,Africa,Tablet,9.99,Credit Card,5,4.88,Comedy,0
+CUST_0325,57,Male,Standard,75.9,34,Oceania,Desktop,9.99,Credit Card,5,3.86,Horror,1
+CUST_0326,37,Male,Basic,61.6,80,Africa,Laptop,19.99,Gift Card,3,2.23,Romance,1
+CUST_0327,52,Male,Basic,9.4,34,Asia,Tablet,9.99,PayPal,5,0.22,Comedy,0
+CUST_0328,65,Female,Standard,179.5,18,North America,Tablet,14.99,Debit Card,2,1.7,Sci-Fi,0
+CUST_0329,42,Male,Basic,29.8,19,Africa,Mobile,14.99,Gift Card,1,2.73,Horror,0
+CUST_0330,52,Female,Basic,8.7,34,Europe,Tablet,9.99,Gift Card,2,1.76,Action,0
+CUST_0331,42,Female,Basic,9.9,31,Africa,Laptop,14.99,PayPal,3,0.73,Drama,0
+CUST_0332,46,Female,Premium,5.2,47,North America,TV,9.99,Gift Card,6,2.33,Drama,0
+CUST_0333,35,Female,Premium,81.4,43,Oceania,TV,14.99,Credit Card,3,1.42,Action,1
+CUST_0334,63,Male,Standard,6.5,23,Oceania,TV,14.99,Credit Card,1,4.56,Documentary,0
+CUST_0335,35,Female,Basic,6.7,60,North America,TV,9.99,Crypto,5,0.69,Sci-Fi,0
+CUST_0336,19,Male,Basic,95.0,16,Asia,Mobile,9.99,Gift Card,4,0.44,Romance,0
+CUST_0337,52,Male,Standard,21.1,70,Asia,Tablet,19.99,Crypto,3,0.23,Drama,1
+CUST_0338,33,Female,Standard,1.6,49,Oceania,TV,9.99,Debit Card,1,1.77,Comedy,0
+CUST_0339,58,Male,Basic,2.7,64,Oceania,Desktop,9.99,Credit Card,4,3.37,Romance,0
+CUST_0340,53,Male,Standard,7.7,31,North America,TV,19.99,Debit Card,5,3.71,Drama,1
+CUST_0341,50,Female,Premium,12.0,35,Asia,Tablet,9.99,PayPal,6,2.38,Sci-Fi,0
+CUST_0342,21,Male,Standard,54.7,12,Oceania,TV,9.99,Credit Card,3,3.48,Documentary,0
+CUST_0343,50,Female,Standard,8.6,69,Asia,Mobile,19.99,Debit Card,6,1.93,Sci-Fi,1
+CUST_0344,31,Male,Premium,6.3,57,Oceania,Laptop,9.99,PayPal,1,3.41,Comedy,0
+CUST_0345,38,Female,Basic,72.3,13,Africa,Laptop,9.99,Debit Card,6,0.39,Sci-Fi,1
+CUST_0346,65,Female,Standard,55.6,36,Europe,Tablet,19.99,PayPal,6,2.08,Romance,0
+CUST_0347,37,Female,Premium,28.6,78,South America,Laptop,19.99,PayPal,1,4.0,Comedy,0
+CUST_0348,25,Female,Basic,39.8,67,Africa,Laptop,14.99,Credit Card,1,4.05,Action,1
+CUST_0349,24,Male,Standard,18.7,39,South America,Desktop,9.99,Crypto,3,3.64,Horror,0
+CUST_0350,20,Female,Standard,32.9,58,Oceania,Tablet,14.99,PayPal,6,1.18,Action,0
+CUST_0351,34,Male,Standard,35.3,79,Europe,Tablet,14.99,PayPal,4,1.39,Romance,1
+CUST_0352,50,Female,Standard,24.5,15,Europe,Laptop,19.99,Credit Card,1,4.98,Horror,1
+CUST_0353,65,Male,Premium,118.5,61,Oceania,Laptop,9.99,Crypto,5,0.7,Action,1
+CUST_0354,29,Female,Premium,0.8,3,Oceania,Laptop,9.99,Gift Card,6,1.07,Horror,0
+CUST_0355,68,Male,Basic,76.2,44,Asia,Mobile,19.99,Gift Card,1,0.82,Drama,0
+CUST_0356,39,Female,Premium,6.6,89,Oceania,TV,14.99,Crypto,4,1.77,Sci-Fi,0
+CUST_0357,39,Female,Basic,79.9,27,North America,Mobile,19.99,Debit Card,3,1.21,Comedy,0
+CUST_0358,63,Female,Basic,47.8,65,Oceania,Tablet,9.99,Credit Card,6,2.59,Horror,1
+CUST_0359,47,Male,Standard,92.7,30,North America,Desktop,19.99,Crypto,1,2.48,Drama,0
+CUST_0360,55,Female,Standard,5.1,2,Oceania,TV,9.99,Gift Card,1,4.53,Sci-Fi,0
+CUST_0361,55,Male,Standard,40.9,7,Asia,Desktop,14.99,PayPal,5,0.37,Sci-Fi,0
+CUST_0362,62,Male,Premium,34.8,23,North America,Tablet,9.99,Gift Card,5,1.74,Documentary,0
+CUST_0363,68,Male,Standard,61.2,14,Africa,Tablet,14.99,PayPal,6,3.06,Action,1
+CUST_0364,25,Male,Standard,38.2,42,North America,Desktop,14.99,Credit Card,1,3.1,Documentary,0
+CUST_0365,44,Female,Basic,38.9,30,Asia,Desktop,9.99,PayPal,6,2.5,Romance,0
+CUST_0366,44,Female,Premium,28.1,72,South America,Desktop,9.99,Crypto,1,4.12,Drama,1
+CUST_0367,51,Male,Premium,18.5,44,North America,Tablet,14.99,PayPal,5,0.5,Documentary,0
+CUST_0368,38,Male,Premium,32.9,65,Oceania,Laptop,19.99,Debit Card,4,4.11,Documentary,0
+CUST_0369,47,Male,Basic,6.3,7,Oceania,Desktop,9.99,Crypto,2,2.57,Sci-Fi,0
+CUST_0370,50,Male,Basic,162.9,70,South America,TV,14.99,Credit Card,2,0.84,Drama,0
+CUST_0371,45,Other,Basic,62.7,56,Asia,Tablet,14.99,Crypto,1,4.45,Sci-Fi,0
+CUST_0372,64,Male,Basic,152.3,79,Europe,Mobile,19.99,Debit Card,5,3.32,Comedy,1
+CUST_0373,50,Male,Basic,12.9,29,Oceania,Mobile,9.99,Credit Card,3,0.99,Horror,0
+CUST_0374,22,Male,Premium,105.7,73,Africa,TV,14.99,Gift Card,3,0.36,Romance,1
+CUST_0375,65,Female,Standard,82.7,17,Asia,Laptop,19.99,Debit Card,2,0.88,Romance,1
+CUST_0376,36,Other,Basic,56.5,68,North America,Desktop,14.99,Credit Card,4,3.12,Action,0
+CUST_0377,21,Female,Basic,49.0,38,North America,Tablet,9.99,PayPal,2,1.06,Sci-Fi,0
+CUST_0378,52,Female,Basic,19.0,59,Africa,Desktop,19.99,Crypto,1,1.28,Horror,0
+CUST_0379,66,Female,Basic,84.8,42,Oceania,Tablet,14.99,Credit Card,4,0.32,Action,0
+CUST_0380,34,Male,Basic,34.8,44,Asia,Mobile,19.99,Crypto,3,3.67,Romance,1
+CUST_0381,61,Female,Basic,3.7,22,Africa,Desktop,9.99,PayPal,5,4.09,Horror,0
+CUST_0382,45,Female,Premium,18.8,68,Oceania,TV,19.99,Credit Card,5,4.02,Documentary,0
+CUST_0383,47,Female,Premium,136.9,5,Asia,Laptop,9.99,Gift Card,1,0.81,Comedy,0
+CUST_0384,46,Female,Basic,95.1,55,North America,TV,14.99,Debit Card,2,4.54,Documentary,0
+CUST_0385,63,Female,Standard,200.6,3,Asia,Laptop,9.99,Credit Card,1,3.43,Comedy,0
+CUST_0386,70,Female,Premium,49.4,22,South America,Desktop,14.99,PayPal,5,4.51,Sci-Fi,0
+CUST_0387,23,Other,Basic,14.2,5,Europe,Desktop,14.99,Credit Card,3,2.35,Drama,0
+CUST_0388,52,Female,Basic,8.9,31,Asia,Laptop,9.99,Crypto,5,2.3,Action,0
+CUST_0389,58,Female,Premium,10.3,17,Europe,Mobile,14.99,Credit Card,4,3.97,Action,0
+CUST_0390,54,Female,Basic,1.0,14,Asia,Tablet,19.99,Gift Card,6,0.65,Drama,0
+CUST_0391,41,Male,Standard,24.8,39,Europe,TV,14.99,Credit Card,5,2.7,Horror,0
+CUST_0392,46,Female,Standard,10.6,72,South America,TV,9.99,Debit Card,5,4.21,Drama,0
+CUST_0393,66,Male,Basic,26.5,73,North America,TV,19.99,Credit Card,6,4.18,Sci-Fi,0
+CUST_0394,63,Female,Basic,136.7,83,Oceania,Desktop,19.99,Crypto,4,4.79,Romance,0
+CUST_0395,70,Other,Premium,28.2,5,Europe,TV,14.99,Credit Card,2,3.55,Drama,1
+CUST_0396,48,Female,Basic,105.2,62,South America,Tablet,14.99,Gift Card,5,1.2,Comedy,0
+CUST_0397,52,Male,Basic,46.5,66,Europe,Tablet,9.99,PayPal,1,0.3,Romance,0
+CUST_0398,50,Male,Standard,14.2,10,North America,Laptop,19.99,Credit Card,5,2.5,Drama,1
+CUST_0399,69,Male,Standard,22.0,42,Europe,Desktop,9.99,Credit Card,1,2.67,Action,1
+CUST_0400,38,Female,Basic,4.4,16,South America,Tablet,14.99,Debit Card,4,1.35,Documentary,0
+CUST_0401,49,Male,Premium,20.3,3,South America,Mobile,19.99,Gift Card,5,0.8,Comedy,0
+CUST_0402,40,Male,Basic,56.6,62,Africa,Desktop,9.99,PayPal,4,3.01,Sci-Fi,0
+CUST_0403,50,Male,Premium,3.7,67,North America,Desktop,9.99,Crypto,4,3.87,Comedy,0
+CUST_0404,20,Female,Premium,11.5,80,Africa,Tablet,9.99,Credit Card,2,4.97,Horror,1
+CUST_0405,35,Female,Standard,24.0,40,North America,Mobile,9.99,PayPal,5,3.84,Documentary,0
+CUST_0406,42,Male,Standard,201.0,82,Europe,Laptop,9.99,Crypto,1,4.01,Comedy,0
+CUST_0407,59,Male,Premium,76.8,4,South America,Tablet,19.99,Gift Card,1,3.16,Drama,0
+CUST_0408,48,Female,Basic,66.1,31,Africa,Mobile,9.99,Gift Card,5,4.93,Comedy,0
+CUST_0409,20,Female,Standard,6.2,85,Europe,Desktop,19.99,PayPal,6,3.27,Comedy,0
+CUST_0410,57,Female,Basic,75.9,69,South America,Mobile,9.99,Crypto,2,4.33,Comedy,1
+CUST_0411,63,Male,Basic,76.9,34,North America,Desktop,14.99,Gift Card,2,4.74,Horror,0
+CUST_0412,41,Female,Basic,46.0,21,South America,Tablet,14.99,PayPal,2,4.66,Comedy,0
+CUST_0413,67,Female,Premium,232.1,64,Europe,Tablet,9.99,Gift Card,1,2.03,Comedy,0
+CUST_0414,49,Female,Premium,19.7,83,Africa,TV,14.99,Gift Card,4,0.58,Horror,0
+CUST_0415,64,Female,Basic,141.7,21,Africa,TV,19.99,Gift Card,6,1.02,Romance,0
+CUST_0416,39,Male,Basic,123.1,10,South America,TV,9.99,Debit Card,2,0.48,Documentary,1
+CUST_0417,40,Male,Standard,0.6,76,Europe,Tablet,19.99,Crypto,1,0.71,Sci-Fi,0
+CUST_0418,19,Female,Standard,29.9,2,Asia,Laptop,9.99,PayPal,1,1.09,Romance,1
+CUST_0419,44,Female,Basic,188.8,8,North America,Tablet,14.99,PayPal,4,1.84,Action,0
+CUST_0420,59,Female,Standard,5.4,59,North America,Mobile,19.99,Crypto,5,2.81,Horror,0
+CUST_0421,19,Female,Standard,39.7,75,Europe,Tablet,14.99,Crypto,5,3.62,Horror,0
+CUST_0422,43,Female,Premium,193.1,86,Asia,Tablet,14.99,Crypto,2,1.21,Comedy,0
+CUST_0423,34,Female,Basic,40.5,13,Africa,Desktop,9.99,Crypto,2,3.43,Comedy,1
+CUST_0424,57,Male,Standard,10.5,17,Oceania,Desktop,19.99,Credit Card,6,3.58,Sci-Fi,0
+CUST_0425,50,Female,Standard,43.6,72,Oceania,Desktop,14.99,PayPal,4,2.88,Action,0
+CUST_0426,26,Male,Premium,11.4,22,Europe,Tablet,9.99,Credit Card,2,4.54,Comedy,0
+CUST_0427,60,Male,Standard,36.7,73,Asia,Laptop,9.99,Gift Card,4,0.73,Drama,1
+CUST_0428,65,Other,Standard,3.8,82,Asia,Mobile,9.99,Gift Card,1,1.05,Comedy,0
+CUST_0429,56,Male,Basic,46.5,46,North America,Mobile,14.99,PayPal,2,2.26,Comedy,0
+CUST_0430,46,Male,Premium,36.4,68,Africa,Laptop,9.99,Gift Card,1,0.81,Drama,0
+CUST_0431,59,Male,Standard,67.4,46,South America,Laptop,19.99,Crypto,3,2.92,Action,0
+CUST_0432,43,Female,Basic,49.8,86,Asia,Mobile,19.99,Credit Card,4,2.11,Drama,0
+CUST_0433,52,Male,Standard,39.9,29,South America,TV,14.99,Crypto,3,1.57,Horror,1
+CUST_0434,67,Male,Basic,58.5,24,Oceania,Desktop,19.99,Gift Card,2,1.02,Drama,0
+CUST_0435,42,Male,Basic,7.8,27,South America,Desktop,9.99,Credit Card,1,1.81,Documentary,0
+CUST_0436,41,Male,Premium,45.2,24,Africa,Mobile,14.99,Crypto,2,3.12,Horror,0
+CUST_0437,30,Male,Standard,9.4,73,Africa,Laptop,9.99,PayPal,3,2.96,Comedy,0
+CUST_0438,24,Male,Standard,129.9,77,South America,TV,14.99,Crypto,2,0.99,Sci-Fi,0
+CUST_0439,53,Female,Basic,3.5,57,Europe,Mobile,14.99,Gift Card,6,0.8,Horror,1
+CUST_0440,62,Male,Premium,28.1,40,Asia,Desktop,9.99,Credit Card,5,0.33,Action,1
+CUST_0441,37,Male,Basic,59.5,24,Europe,Tablet,19.99,PayPal,3,0.26,Action,1
+CUST_0442,18,Male,Basic,30.6,77,South America,Laptop,19.99,Credit Card,2,4.42,Drama,1
+CUST_0443,25,Male,Premium,4.8,47,Asia,Tablet,14.99,PayPal,1,0.42,Horror,0
+CUST_0444,63,Female,Premium,40.3,9,North America,Mobile,9.99,Credit Card,2,3.71,Comedy,0
+CUST_0445,33,Female,Standard,51.3,74,Europe,Desktop,9.99,Gift Card,1,4.39,Action,0
+CUST_0446,31,Male,Basic,60.8,10,Europe,TV,14.99,PayPal,5,0.67,Romance,0
+CUST_0447,29,Male,Premium,23.4,84,South America,Tablet,19.99,Debit Card,2,2.29,Comedy,0
+CUST_0448,68,Male,Standard,41.5,20,Oceania,TV,9.99,Credit Card,5,4.82,Romance,0
+CUST_0449,40,Female,Premium,30.0,85,South America,Desktop,19.99,Credit Card,3,4.2,Documentary,0
+CUST_0450,32,Female,Premium,55.7,44,Europe,Tablet,19.99,Crypto,1,2.55,Romance,1
+CUST_0451,45,Female,Basic,43.8,6,Asia,TV,14.99,PayPal,6,3.86,Action,0
+CUST_0452,51,Male,Basic,37.3,80,Oceania,TV,14.99,Debit Card,3,4.2,Drama,1
+CUST_0453,19,Female,Standard,14.4,63,South America,Tablet,19.99,Gift Card,1,1.87,Documentary,0
+CUST_0454,49,Male,Basic,0.1,63,South America,Desktop,9.99,Crypto,5,4.48,Horror,0
+CUST_0455,40,Male,Basic,9.6,1,Europe,TV,9.99,Debit Card,4,2.46,Comedy,0
+CUST_0456,39,Male,Premium,6.2,75,Europe,Mobile,14.99,PayPal,2,2.73,Action,0
+CUST_0457,68,Male,Standard,29.8,41,North America,Tablet,19.99,Debit Card,5,5.0,Documentary,0
+CUST_0458,42,Female,Premium,47.4,81,South America,Laptop,9.99,Credit Card,1,4.25,Documentary,0
+CUST_0459,39,Female,Standard,12.0,53,Europe,Laptop,9.99,Credit Card,1,1.94,Action,0
+CUST_0460,39,Male,Standard,139.9,74,Africa,Desktop,14.99,Crypto,1,0.25,Horror,0
+CUST_0461,66,Female,Basic,0.3,15,Oceania,Mobile,19.99,PayPal,1,3.21,Horror,0
+CUST_0462,69,Other,Basic,74.0,17,Africa,TV,9.99,PayPal,2,3.58,Drama,0
+CUST_0463,59,Female,Basic,49.1,58,Oceania,Laptop,14.99,Debit Card,3,3.32,Sci-Fi,0
+CUST_0464,23,Female,Basic,23.4,89,South America,Desktop,9.99,Crypto,6,4.85,Romance,0
+CUST_0465,32,Female,Premium,2.6,15,North America,Mobile,9.99,PayPal,4,4.34,Horror,0
+CUST_0466,60,Other,Basic,49.4,5,Europe,Mobile,9.99,Credit Card,2,2.35,Drama,0
+CUST_0467,54,Female,Standard,24.4,56,Europe,Desktop,14.99,Debit Card,1,0.5,Romance,0
+CUST_0468,50,Male,Basic,137.7,46,Europe,Desktop,19.99,Gift Card,2,2.49,Documentary,0
+CUST_0469,25,Male,Basic,39.0,47,South America,TV,14.99,Credit Card,5,3.51,Action,1
+CUST_0470,70,Female,Standard,140.4,41,Oceania,Desktop,19.99,Crypto,6,3.12,Horror,0
+CUST_0471,61,Male,Basic,12.5,75,Europe,TV,9.99,PayPal,1,2.78,Drama,0
+CUST_0472,61,Female,Basic,64.7,59,Africa,TV,19.99,Credit Card,4,2.45,Documentary,0
+CUST_0473,22,Male,Basic,48.0,76,Europe,Tablet,9.99,Gift Card,1,1.61,Horror,0
+CUST_0474,56,Male,Basic,67.2,3,South America,Mobile,9.99,Gift Card,6,1.53,Comedy,0
+CUST_0475,21,Male,Premium,12.1,1,North America,Mobile,14.99,Crypto,4,2.6,Sci-Fi,0
+CUST_0476,23,Male,Basic,54.7,89,Africa,Mobile,9.99,Credit Card,6,0.97,Documentary,0
+CUST_0477,62,Female,Basic,34.5,58,Europe,Tablet,14.99,Debit Card,4,1.84,Horror,0
+CUST_0478,49,Female,Standard,67.9,26,Europe,TV,19.99,Credit Card,3,1.76,Documentary,0
+CUST_0479,69,Female,Basic,19.8,26,Asia,TV,19.99,Gift Card,3,3.02,Action,0
+CUST_0480,47,Female,Premium,110.4,78,Oceania,Desktop,9.99,Crypto,2,0.52,Action,0
+CUST_0481,64,Male,Standard,4.4,71,Africa,Tablet,14.99,Crypto,2,4.18,Sci-Fi,0
+CUST_0482,52,Female,Standard,82.3,6,Asia,Desktop,9.99,Debit Card,4,2.9,Action,0
+CUST_0483,57,Female,Standard,98.8,62,North America,Tablet,14.99,Crypto,1,3.42,Romance,1
+CUST_0484,69,Female,Basic,85.0,45,Oceania,Desktop,14.99,Crypto,5,3.57,Comedy,1
+CUST_0485,33,Male,Standard,35.9,62,Africa,Laptop,14.99,Crypto,5,1.6,Action,0
+CUST_0486,30,Female,Basic,28.8,11,Europe,Mobile,19.99,Crypto,1,2.46,Comedy,0
+CUST_0487,67,Female,Premium,279.5,12,Africa,Mobile,14.99,Crypto,1,4.79,Action,0
+CUST_0488,59,Other,Basic,13.0,42,Europe,TV,19.99,Gift Card,3,3.88,Romance,0
+CUST_0489,47,Female,Standard,39.6,16,Oceania,Laptop,14.99,Credit Card,5,4.85,Documentary,1
+CUST_0490,36,Male,Standard,55.5,62,Europe,Mobile,19.99,PayPal,4,3.78,Horror,1
+CUST_0491,34,Female,Basic,60.3,80,North America,TV,19.99,Crypto,6,1.04,Horror,0
+CUST_0492,36,Female,Basic,11.4,35,South America,Laptop,19.99,PayPal,2,0.51,Action,0
+CUST_0493,45,Male,Standard,53.1,84,Europe,Mobile,9.99,PayPal,6,2.97,Horror,0
+CUST_0494,43,Female,Premium,85.3,7,North America,Desktop,14.99,Gift Card,3,1.92,Action,0
+CUST_0495,54,Female,Basic,2.6,68,South America,Tablet,9.99,Crypto,5,1.52,Action,1
+CUST_0496,43,Male,Premium,121.2,89,Oceania,Laptop,14.99,PayPal,1,4.07,Sci-Fi,1
+CUST_0497,70,Male,Premium,1.5,79,Oceania,TV,14.99,Crypto,5,1.96,Drama,0
+CUST_0498,40,Male,Premium,22.0,35,Africa,Laptop,9.99,Debit Card,4,1.72,Drama,0
+CUST_0499,26,Male,Basic,0.8,27,North America,TV,19.99,Debit Card,3,4.28,Sci-Fi,0
+CUST_0500,29,Male,Standard,4.0,46,North America,Laptop,14.99,Debit Card,1,4.26,Drama,0
+CUST_0501,70,Female,Basic,121.1,75,Asia,TV,19.99,PayPal,6,1.91,Comedy,1
+CUST_0502,18,Male,Premium,21.9,29,Asia,Mobile,9.99,Debit Card,4,4.2,Drama,0
+CUST_0503,18,Male,Standard,27.6,22,South America,Desktop,19.99,Gift Card,6,4.28,Action,0
+CUST_0504,64,Female,Basic,12.1,15,South America,Mobile,14.99,Gift Card,2,2.23,Romance,0
+CUST_0505,51,Female,Standard,45.5,13,Asia,Desktop,14.99,PayPal,3,0.52,Romance,1
+CUST_0506,49,Male,Basic,45.2,73,South America,Mobile,14.99,Crypto,4,0.21,Documentary,0
+CUST_0507,65,Male,Premium,23.3,70,Europe,Mobile,9.99,Credit Card,4,2.71,Drama,1
+CUST_0508,42,Male,Premium,20.3,51,Asia,Laptop,14.99,Crypto,6,1.85,Romance,1
+CUST_0509,57,Female,Standard,108.1,36,North America,Tablet,9.99,Crypto,1,4.99,Drama,1
+CUST_0510,62,Male,Basic,24.2,28,Europe,TV,19.99,Crypto,2,3.91,Documentary,0
+CUST_0511,70,Female,Standard,34.0,66,South America,TV,14.99,Crypto,6,3.85,Romance,0
+CUST_0512,18,Other,Basic,16.7,14,Oceania,TV,14.99,Credit Card,4,4.79,Action,0
+CUST_0513,33,Male,Basic,77.3,46,Africa,Desktop,14.99,Debit Card,3,4.46,Comedy,0
+CUST_0514,56,Female,Premium,25.3,45,Asia,TV,19.99,Crypto,4,1.73,Sci-Fi,0
+CUST_0515,22,Other,Basic,36.0,51,Oceania,TV,14.99,Gift Card,5,1.0,Sci-Fi,0
+CUST_0516,39,Male,Basic,14.6,18,South America,Laptop,9.99,PayPal,3,3.78,Sci-Fi,0
+CUST_0517,46,Female,Premium,219.7,76,North America,Mobile,19.99,PayPal,3,2.02,Drama,1
+CUST_0518,20,Female,Basic,17.2,20,Africa,TV,19.99,Gift Card,4,2.47,Romance,0
+CUST_0519,29,Female,Basic,73.6,63,Oceania,Tablet,19.99,Crypto,1,3.23,Romance,0
+CUST_0520,43,Female,Premium,27.9,36,Africa,TV,19.99,Credit Card,3,4.56,Documentary,1
+CUST_0521,33,Female,Basic,11.5,26,Asia,Desktop,19.99,Debit Card,5,2.21,Action,1
+CUST_0522,68,Female,Premium,80.4,54,South America,Desktop,9.99,PayPal,6,3.96,Horror,1
+CUST_0523,54,Female,Premium,20.3,28,North America,Desktop,19.99,Debit Card,1,1.49,Romance,0
+CUST_0524,39,Female,Premium,100.2,19,South America,TV,14.99,Credit Card,1,3.55,Comedy,1
+CUST_0525,46,Female,Standard,123.4,24,Africa,Laptop,19.99,PayPal,1,0.21,Documentary,0
+CUST_0526,31,Female,Basic,98.2,69,Oceania,Tablet,19.99,Debit Card,3,4.38,Romance,0
+CUST_0527,45,Male,Basic,1.8,62,Asia,TV,19.99,Credit Card,1,0.35,Romance,0
+CUST_0528,22,Male,Premium,77.4,35,Asia,Laptop,19.99,Debit Card,4,3.62,Documentary,0
+CUST_0529,64,Male,Premium,26.5,1,South America,Laptop,19.99,Crypto,1,0.42,Documentary,0
+CUST_0530,66,Male,Standard,103.5,21,Oceania,TV,9.99,Credit Card,5,1.48,Drama,0
+CUST_0531,47,Male,Basic,50.8,15,Oceania,TV,9.99,Debit Card,2,2.59,Romance,0
+CUST_0532,63,Female,Basic,89.7,17,Africa,Laptop,19.99,Crypto,5,2.22,Horror,0
+CUST_0533,69,Male,Basic,34.6,68,South America,Laptop,9.99,Crypto,3,1.12,Comedy,0
+CUST_0534,22,Female,Standard,38.3,53,South America,Laptop,14.99,Credit Card,1,1.8,Action,1
+CUST_0535,29,Male,Standard,7.8,29,Europe,TV,19.99,Gift Card,1,3.69,Action,0
+CUST_0536,33,Female,Premium,76.6,44,South America,Laptop,14.99,PayPal,4,3.41,Horror,0
+CUST_0537,43,Other,Standard,27.2,18,Asia,Desktop,14.99,Credit Card,6,0.54,Documentary,0
+CUST_0538,43,Male,Basic,34.7,86,Africa,TV,19.99,Crypto,1,3.79,Documentary,1
+CUST_0539,65,Female,Standard,76.9,33,Oceania,Desktop,14.99,Crypto,5,0.45,Documentary,1
+CUST_0540,38,Male,Standard,45.7,12,South America,Mobile,14.99,Credit Card,3,2.81,Romance,0
+CUST_0541,56,Female,Standard,11.2,42,Africa,TV,14.99,Gift Card,2,1.45,Documentary,0
+CUST_0542,53,Male,Standard,44.6,61,South America,Mobile,19.99,PayPal,1,3.02,Documentary,0
+CUST_0543,50,Female,Premium,26.2,21,Oceania,Laptop,19.99,Debit Card,2,1.45,Romance,1
+CUST_0544,47,Male,Premium,31.7,51,North America,Laptop,14.99,Credit Card,1,4.93,Romance,1
+CUST_0545,54,Female,Basic,1.4,51,Oceania,Tablet,19.99,PayPal,3,1.69,Horror,1
+CUST_0546,40,Female,Basic,11.8,35,Oceania,Laptop,19.99,PayPal,6,1.36,Drama,0
+CUST_0547,27,Male,Standard,16.5,72,Oceania,Mobile,14.99,Crypto,5,1.54,Romance,0
+CUST_0548,22,Male,Basic,62.4,18,South America,Laptop,19.99,Debit Card,3,4.5,Comedy,1
+CUST_0549,53,Male,Basic,0.6,37,Europe,TV,9.99,Credit Card,2,3.25,Documentary,0
+CUST_0550,51,Male,Basic,26.3,69,Oceania,Laptop,19.99,Crypto,1,3.71,Drama,0
+CUST_0551,69,Female,Standard,128.9,78,Asia,Tablet,9.99,Crypto,2,4.61,Action,0
+CUST_0552,48,Male,Basic,5.9,56,Asia,Laptop,14.99,Gift Card,5,4.58,Horror,1
+CUST_0553,27,Male,Standard,36.3,19,Africa,Mobile,19.99,PayPal,3,3.75,Drama,0
+CUST_0554,36,Male,Premium,77.2,8,Europe,Mobile,14.99,Credit Card,2,1.15,Romance,0
+CUST_0555,49,Female,Basic,142.8,31,Africa,Laptop,14.99,Credit Card,2,4.25,Documentary,0
+CUST_0556,18,Male,Basic,68.7,3,Asia,Mobile,14.99,Credit Card,5,1.18,Documentary,1
+CUST_0557,22,Male,Basic,63.7,49,Asia,Mobile,14.99,Crypto,1,3.77,Documentary,0
+CUST_0558,62,Male,Premium,87.6,81,North America,Tablet,14.99,Gift Card,2,3.49,Drama,0
+CUST_0559,21,Male,Basic,29.5,4,Oceania,TV,19.99,Debit Card,5,3.84,Documentary,0
+CUST_0560,33,Female,Basic,82.0,19,Asia,Tablet,9.99,Crypto,1,2.76,Romance,1
+CUST_0561,41,Male,Basic,0.4,86,South America,Desktop,19.99,Debit Card,6,3.27,Drama,1
+CUST_0562,33,Male,Premium,129.2,74,South America,Tablet,19.99,Gift Card,1,4.78,Documentary,1
+CUST_0563,19,Female,Standard,29.3,36,Africa,Laptop,19.99,PayPal,6,0.69,Action,0
+CUST_0564,66,Female,Premium,40.3,21,Africa,TV,19.99,Credit Card,3,1.68,Action,1
+CUST_0565,45,Male,Premium,14.7,57,Oceania,Laptop,9.99,Debit Card,5,3.13,Comedy,0
+CUST_0566,49,Female,Basic,67.8,67,Oceania,Desktop,19.99,Crypto,1,4.83,Documentary,0
+CUST_0567,44,Female,Premium,4.0,43,North America,TV,14.99,Debit Card,6,0.66,Documentary,0
+CUST_0568,37,Male,Basic,103.0,33,Europe,Mobile,19.99,PayPal,6,0.31,Drama,0
+CUST_0569,41,Female,Premium,88.0,76,Africa,Tablet,19.99,Credit Card,3,0.47,Drama,1
+CUST_0570,29,Female,Standard,12.2,41,Oceania,Laptop,9.99,Debit Card,4,0.45,Sci-Fi,0
+CUST_0571,67,Male,Premium,82.9,8,Africa,Desktop,9.99,PayPal,5,4.56,Documentary,0
+CUST_0572,52,Male,Basic,77.2,6,Oceania,Mobile,14.99,Crypto,4,3.66,Comedy,0
+CUST_0573,50,Male,Basic,50.0,67,Asia,Tablet,19.99,Gift Card,1,3.45,Documentary,0
+CUST_0574,50,Female,Basic,23.4,18,Africa,Mobile,19.99,Crypto,5,2.71,Romance,0
+CUST_0575,68,Other,Basic,15.8,30,Asia,Tablet,19.99,Credit Card,3,3.95,Drama,0
+CUST_0576,60,Female,Basic,13.2,34,Africa,TV,14.99,Crypto,1,0.95,Documentary,0
+CUST_0577,54,Male,Basic,19.2,56,Europe,Mobile,9.99,Crypto,5,2.08,Drama,0
+CUST_0578,29,Female,Basic,116.9,84,North America,Mobile,14.99,Crypto,5,2.55,Documentary,0
+CUST_0579,20,Female,Standard,4.0,60,South America,Mobile,19.99,Crypto,4,0.73,Horror,1
+CUST_0580,18,Male,Premium,88.3,30,South America,TV,9.99,Credit Card,1,2.21,Drama,0
+CUST_0581,50,Male,Standard,21.5,82,South America,Desktop,9.99,PayPal,3,1.72,Comedy,1
+CUST_0582,57,Female,Basic,36.9,52,Asia,Tablet,14.99,Debit Card,3,0.37,Horror,1
+CUST_0583,27,Male,Standard,79.1,31,Oceania,Mobile,9.99,Gift Card,1,0.86,Romance,1
+CUST_0584,60,Female,Basic,107.9,65,South America,TV,9.99,Debit Card,1,3.87,Documentary,0
+CUST_0585,61,Male,Premium,21.1,58,Europe,Desktop,19.99,Debit Card,6,0.29,Sci-Fi,0
+CUST_0586,46,Male,Basic,31.0,9,South America,Tablet,19.99,Gift Card,2,4.68,Romance,1
+CUST_0587,30,Male,Standard,26.8,1,Africa,TV,9.99,Credit Card,4,0.61,Drama,0
+CUST_0588,29,Male,Premium,0.7,65,Asia,Tablet,9.99,Gift Card,1,4.04,Horror,0
+CUST_0589,48,Female,Premium,17.5,59,Africa,Mobile,14.99,Credit Card,1,4.51,Romance,0
+CUST_0590,63,Male,Standard,30.7,87,Africa,Desktop,14.99,Debit Card,2,4.72,Comedy,0
+CUST_0591,19,Female,Premium,26.5,16,Africa,TV,9.99,Credit Card,2,4.36,Sci-Fi,1
+CUST_0592,68,Female,Premium,64.0,15,North America,Desktop,19.99,PayPal,5,1.58,Drama,0
+CUST_0593,67,Female,Standard,24.3,15,North America,Mobile,9.99,Gift Card,3,1.8,Horror,0
+CUST_0594,52,Male,Standard,33.6,45,Oceania,Desktop,9.99,PayPal,4,2.25,Romance,0
+CUST_0595,40,Female,Standard,28.1,38,Asia,Desktop,19.99,Debit Card,5,0.87,Horror,0
+CUST_0596,34,Female,Standard,67.5,30,Europe,Laptop,19.99,Gift Card,1,0.31,Horror,0
+CUST_0597,43,Male,Standard,99.4,87,Europe,Desktop,14.99,Debit Card,2,4.37,Romance,0
+CUST_0598,25,Male,Standard,38.0,0,Europe,Tablet,14.99,PayPal,6,2.86,Action,0
+CUST_0599,46,Female,Basic,77.9,10,Africa,TV,14.99,Debit Card,3,3.12,Documentary,0
+CUST_0600,43,Other,Basic,17.6,84,North America,Laptop,14.99,Gift Card,5,4.65,Drama,1
+CUST_0601,27,Male,Basic,39.0,3,Asia,TV,19.99,Gift Card,6,3.39,Drama,0
+CUST_0602,43,Female,Basic,21.2,70,Africa,TV,9.99,Debit Card,3,3.52,Sci-Fi,0
+CUST_0603,51,Female,Basic,26.7,25,North America,Mobile,14.99,Gift Card,6,3.98,Sci-Fi,0
+CUST_0604,68,Female,Standard,65.9,49,North America,Mobile,14.99,Gift Card,2,0.76,Sci-Fi,0
+CUST_0605,58,Other,Basic,106.7,11,South America,Laptop,19.99,Debit Card,5,1.93,Drama,1
+CUST_0606,24,Female,Premium,6.5,80,South America,Mobile,19.99,PayPal,5,4.85,Horror,1
+CUST_0607,21,Male,Basic,50.3,74,Asia,Mobile,9.99,Gift Card,3,4.63,Sci-Fi,0
+CUST_0608,70,Male,Basic,43.6,64,Asia,Mobile,9.99,Gift Card,6,4.44,Romance,0
+CUST_0609,67,Male,Standard,6.3,46,Asia,TV,19.99,Gift Card,2,2.37,Documentary,0
+CUST_0610,62,Female,Standard,11.9,52,Africa,Laptop,14.99,Gift Card,1,4.31,Comedy,0
+CUST_0611,28,Female,Basic,18.6,70,Oceania,TV,14.99,Debit Card,5,0.43,Drama,0
+CUST_0612,46,Male,Premium,9.1,1,Asia,Tablet,14.99,PayPal,1,0.91,Romance,1
+CUST_0613,53,Female,Premium,14.0,23,South America,TV,9.99,PayPal,2,2.19,Documentary,0
+CUST_0614,42,Female,Basic,15.6,3,Oceania,Tablet,14.99,Credit Card,5,2.52,Documentary,1
+CUST_0615,38,Female,Basic,20.4,18,Africa,Desktop,14.99,Gift Card,5,1.46,Action,0
+CUST_0616,53,Male,Premium,69.2,25,Oceania,Desktop,19.99,Gift Card,6,1.91,Romance,0
+CUST_0617,27,Female,Standard,42.4,74,Europe,Tablet,14.99,Credit Card,1,0.98,Drama,0
+CUST_0618,54,Male,Standard,214.3,39,Oceania,Tablet,19.99,PayPal,6,2.55,Sci-Fi,0
+CUST_0619,26,Male,Premium,26.8,49,Asia,TV,14.99,Crypto,4,4.01,Horror,0
+CUST_0620,41,Male,Basic,70.1,42,Africa,Tablet,9.99,Crypto,1,3.37,Sci-Fi,0
+CUST_0621,52,Male,Standard,102.6,74,Asia,Laptop,14.99,PayPal,1,0.72,Documentary,0
+CUST_0622,66,Male,Basic,56.8,66,South America,Desktop,14.99,Gift Card,4,2.54,Documentary,0
+CUST_0623,52,Female,Premium,26.5,11,Europe,Desktop,19.99,Crypto,2,3.55,Comedy,0
+CUST_0624,65,Male,Standard,70.0,66,South America,Tablet,19.99,Debit Card,2,2.74,Sci-Fi,0
+CUST_0625,53,Female,Standard,11.4,26,Asia,Mobile,19.99,Debit Card,5,2.08,Action,0
+CUST_0626,35,Male,Basic,19.8,53,Asia,Mobile,14.99,Credit Card,3,3.19,Documentary,0
+CUST_0627,66,Female,Basic,39.6,65,Asia,Tablet,14.99,PayPal,6,4.85,Documentary,0
+CUST_0628,56,Other,Standard,42.8,48,North America,Laptop,9.99,PayPal,3,0.66,Horror,0
+CUST_0629,49,Male,Standard,1.1,15,Europe,Mobile,14.99,Crypto,5,2.07,Horror,0
+CUST_0630,41,Male,Standard,145.1,1,Asia,Tablet,9.99,Gift Card,3,2.15,Comedy,0
+CUST_0631,40,Male,Basic,59.6,59,Asia,Laptop,19.99,PayPal,1,2.97,Romance,1
+CUST_0632,49,Female,Premium,34.2,53,South America,Laptop,19.99,Crypto,1,0.93,Comedy,0
+CUST_0633,54,Female,Basic,135.2,29,South America,TV,19.99,Crypto,4,1.05,Comedy,0
+CUST_0634,29,Male,Premium,28.9,83,Asia,Laptop,9.99,PayPal,4,1.57,Horror,1
+CUST_0635,66,Female,Basic,196.7,37,Africa,Mobile,14.99,Crypto,5,4.79,Sci-Fi,0
+CUST_0636,30,Male,Standard,35.9,27,North America,Mobile,19.99,Credit Card,5,3.72,Sci-Fi,0
+CUST_0637,40,Male,Basic,6.1,24,South America,Tablet,14.99,Credit Card,5,3.38,Sci-Fi,1
+CUST_0638,42,Female,Premium,72.4,9,Africa,Tablet,14.99,PayPal,1,4.12,Romance,0
+CUST_0639,52,Male,Standard,56.8,59,North America,Laptop,19.99,Gift Card,3,0.81,Horror,1
+CUST_0640,58,Female,Basic,74.1,41,Asia,Desktop,9.99,Credit Card,6,4.32,Action,0
+CUST_0641,47,Male,Basic,151.2,39,Europe,TV,14.99,Credit Card,5,3.06,Drama,0
+CUST_0642,34,Other,Basic,74.9,76,Oceania,Desktop,19.99,PayPal,5,1.81,Drama,1
+CUST_0643,66,Male,Basic,47.3,41,Oceania,Laptop,14.99,Debit Card,1,4.12,Action,0
+CUST_0644,37,Male,Premium,97.4,46,Asia,Laptop,14.99,Crypto,6,4.05,Sci-Fi,0
+CUST_0645,65,Female,Standard,55.9,36,South America,Desktop,14.99,Credit Card,1,4.26,Drama,0
+CUST_0646,42,Male,Premium,26.2,79,Africa,TV,14.99,Debit Card,6,0.75,Romance,0
+CUST_0647,39,Other,Standard,108.4,21,Europe,Desktop,14.99,Gift Card,1,4.85,Horror,0
+CUST_0648,30,Female,Standard,12.5,56,North America,Tablet,9.99,Debit Card,3,4.81,Drama,0
+CUST_0649,36,Female,Basic,62.7,83,Asia,Mobile,9.99,PayPal,5,1.92,Romance,0
+CUST_0650,66,Female,Basic,106.7,26,Europe,Tablet,19.99,Gift Card,2,0.52,Horror,0
+CUST_0651,53,Female,Premium,65.7,40,Europe,Mobile,9.99,Gift Card,2,1.0,Romance,0
+CUST_0652,29,Female,Premium,59.7,79,South America,Laptop,9.99,Debit Card,5,4.97,Action,0
+CUST_0653,58,Female,Basic,69.8,33,North America,TV,9.99,PayPal,5,2.9,Comedy,0
+CUST_0654,36,Female,Basic,31.3,31,Europe,Desktop,14.99,Credit Card,5,1.91,Action,1
+CUST_0655,29,Male,Standard,103.6,89,South America,TV,14.99,Debit Card,5,1.58,Drama,0
+CUST_0656,26,Male,Premium,11.4,88,Africa,Desktop,19.99,Credit Card,6,1.43,Horror,0
+CUST_0657,24,Female,Basic,6.8,65,South America,Tablet,19.99,Debit Card,3,3.39,Romance,1
+CUST_0658,45,Male,Standard,16.8,11,Africa,Tablet,19.99,Credit Card,2,2.21,Drama,1
+CUST_0659,31,Female,Premium,37.9,39,Africa,Desktop,14.99,Debit Card,4,4.83,Drama,0
+CUST_0660,48,Male,Basic,35.7,72,Europe,TV,9.99,Gift Card,2,3.48,Comedy,1
+CUST_0661,69,Male,Basic,85.9,75,South America,Desktop,9.99,Crypto,2,4.0,Sci-Fi,0
+CUST_0662,36,Female,Standard,25.9,89,Africa,Laptop,14.99,Gift Card,1,1.61,Drama,1
+CUST_0663,64,Female,Premium,33.1,72,North America,Tablet,19.99,Credit Card,5,0.58,Comedy,0
+CUST_0664,33,Male,Basic,0.7,9,Europe,Laptop,19.99,PayPal,5,2.54,Horror,0
+CUST_0665,70,Female,Standard,26.4,47,South America,Tablet,19.99,Gift Card,5,1.71,Horror,0
+CUST_0666,22,Female,Standard,52.2,19,South America,Tablet,14.99,Crypto,1,1.17,Romance,1
+CUST_0667,52,Male,Standard,0.8,38,Oceania,Mobile,19.99,Credit Card,3,4.77,Sci-Fi,0
+CUST_0668,29,Female,Standard,16.5,59,South America,Laptop,19.99,Gift Card,3,2.33,Comedy,0
+CUST_0669,42,Male,Standard,11.7,65,Europe,Laptop,14.99,Debit Card,4,1.04,Action,0
+CUST_0670,69,Male,Standard,2.1,64,North America,Mobile,9.99,PayPal,3,1.15,Horror,1
+CUST_0671,38,Other,Standard,32.6,50,South America,TV,14.99,Credit Card,3,1.55,Sci-Fi,1
+CUST_0672,53,Male,Standard,10.0,35,Oceania,Laptop,14.99,Gift Card,5,5.0,Romance,0
+CUST_0673,70,Female,Standard,67.9,23,Europe,Desktop,14.99,Credit Card,6,1.49,Action,0
+CUST_0674,40,Female,Premium,94.2,26,Africa,Mobile,14.99,Debit Card,2,1.78,Horror,0
+CUST_0675,33,Male,Basic,39.4,1,Asia,Laptop,9.99,Crypto,3,3.36,Horror,0
+CUST_0676,56,Female,Premium,200.1,30,Asia,TV,19.99,Gift Card,3,1.61,Romance,1
+CUST_0677,62,Female,Premium,29.9,56,Africa,Laptop,14.99,Credit Card,1,1.24,Romance,0
+CUST_0678,70,Male,Basic,36.0,77,South America,Tablet,9.99,Credit Card,4,0.96,Documentary,0
+CUST_0679,59,Female,Standard,226.5,65,Asia,Desktop,19.99,Credit Card,6,1.7,Drama,0
+CUST_0680,56,Female,Standard,13.2,28,Asia,Mobile,19.99,Crypto,1,0.71,Drama,0
+CUST_0681,31,Female,Basic,142.8,14,Africa,Tablet,19.99,Credit Card,5,0.29,Action,0
+CUST_0682,48,Female,Basic,2.2,11,South America,TV,14.99,PayPal,2,4.06,Drama,0
+CUST_0683,22,Male,Basic,29.6,27,South America,Tablet,14.99,PayPal,4,0.86,Action,0
+CUST_0684,52,Female,Basic,3.6,83,Africa,Tablet,19.99,Credit Card,1,3.92,Sci-Fi,0
+CUST_0685,40,Female,Premium,65.3,23,South America,TV,19.99,PayPal,3,4.03,Horror,0
+CUST_0686,46,Female,Basic,46.9,20,South America,Tablet,19.99,Gift Card,3,2.78,Documentary,0
+CUST_0687,60,Female,Premium,61.3,9,Europe,Mobile,19.99,PayPal,4,1.69,Documentary,0
+CUST_0688,28,Female,Standard,23.5,77,Europe,Laptop,19.99,Credit Card,3,0.9,Horror,1
+CUST_0689,35,Female,Premium,23.1,17,Africa,Tablet,19.99,Debit Card,1,3.74,Romance,0
+CUST_0690,64,Female,Standard,2.3,87,North America,Mobile,9.99,Gift Card,1,3.09,Comedy,0
+CUST_0691,29,Female,Basic,21.5,13,Asia,Laptop,19.99,Crypto,3,3.35,Comedy,0
+CUST_0692,26,Female,Standard,132.5,33,Europe,Laptop,14.99,Credit Card,3,0.24,Drama,0
+CUST_0693,27,Female,Basic,23.8,57,Asia,Tablet,14.99,Crypto,5,4.65,Romance,0
+CUST_0694,61,Female,Standard,89.0,75,Oceania,Mobile,14.99,Debit Card,2,0.52,Action,0
+CUST_0695,34,Male,Premium,92.4,21,Africa,Tablet,19.99,Crypto,4,1.96,Sci-Fi,0
+CUST_0696,55,Male,Basic,23.4,69,North America,TV,14.99,Credit Card,1,2.13,Documentary,0
+CUST_0697,24,Male,Basic,50.0,35,Oceania,Laptop,9.99,Credit Card,4,0.21,Drama,0
+CUST_0698,63,Female,Standard,5.0,44,Oceania,Tablet,19.99,Debit Card,5,2.59,Horror,1
+CUST_0699,30,Female,Premium,5.5,35,South America,Laptop,14.99,Credit Card,1,3.81,Romance,1
+CUST_0700,57,Female,Standard,2.5,21,Oceania,Mobile,9.99,Debit Card,5,4.15,Documentary,0
+CUST_0701,59,Male,Basic,43.5,77,Africa,Desktop,9.99,Debit Card,5,4.42,Action,0
+CUST_0702,26,Female,Standard,27.8,79,Europe,Tablet,14.99,Credit Card,6,2.54,Action,0
+CUST_0703,67,Male,Basic,39.7,60,Africa,Tablet,9.99,PayPal,3,3.23,Comedy,0
+CUST_0704,44,Male,Standard,36.8,55,Europe,Laptop,14.99,Debit Card,6,0.58,Drama,0
+CUST_0705,19,Female,Premium,21.6,88,Oceania,Mobile,9.99,Credit Card,4,2.54,Horror,1
+CUST_0706,22,Female,Standard,56.6,32,Oceania,TV,19.99,PayPal,4,0.94,Documentary,0
+CUST_0707,46,Male,Premium,71.0,44,North America,Mobile,19.99,Debit Card,3,1.97,Sci-Fi,1
+CUST_0708,54,Male,Basic,0.7,35,Europe,Tablet,19.99,PayPal,6,1.78,Action,0
+CUST_0709,55,Male,Standard,11.6,19,Oceania,TV,19.99,Gift Card,4,2.23,Documentary,1
+CUST_0710,36,Male,Premium,62.5,17,South America,Mobile,19.99,Gift Card,6,2.94,Horror,0
+CUST_0711,25,Female,Basic,24.4,37,Asia,Desktop,14.99,PayPal,3,4.53,Documentary,0
+CUST_0712,65,Male,Premium,54.3,66,North America,Laptop,19.99,Debit Card,1,2.09,Drama,0
+CUST_0713,62,Female,Basic,21.3,22,Africa,Mobile,19.99,Credit Card,5,4.91,Comedy,0
+CUST_0714,18,Female,Standard,24.8,15,North America,Mobile,19.99,Crypto,5,3.84,Documentary,0
+CUST_0715,39,Male,Premium,8.6,58,Asia,Desktop,19.99,Credit Card,6,2.66,Romance,0
+CUST_0716,69,Male,Standard,14.9,68,Europe,Tablet,9.99,Crypto,4,3.29,Comedy,0
+CUST_0717,34,Male,Basic,46.5,67,Africa,Laptop,19.99,Crypto,6,0.69,Horror,0
+CUST_0718,24,Male,Standard,28.4,20,Africa,Mobile,19.99,Debit Card,6,4.25,Comedy,1
+CUST_0719,42,Male,Standard,74.4,77,Europe,TV,14.99,PayPal,2,3.0,Documentary,0
+CUST_0720,62,Female,Premium,95.7,77,North America,Mobile,9.99,Credit Card,5,4.93,Documentary,0
+CUST_0721,21,Male,Standard,39.0,69,Oceania,Laptop,14.99,PayPal,3,3.25,Romance,0
+CUST_0722,53,Other,Basic,71.0,11,North America,Mobile,19.99,Gift Card,6,4.2,Action,1
+CUST_0723,23,Male,Standard,18.3,15,Asia,Desktop,14.99,Debit Card,2,4.04,Romance,0
+CUST_0724,48,Female,Standard,26.8,80,South America,Mobile,14.99,Debit Card,2,1.86,Documentary,0
+CUST_0725,36,Female,Standard,62.4,86,Oceania,Mobile,19.99,Gift Card,5,1.45,Sci-Fi,0
+CUST_0726,61,Female,Standard,24.4,13,North America,TV,9.99,Credit Card,5,2.27,Comedy,1
+CUST_0727,56,Female,Premium,44.4,60,South America,Desktop,9.99,Gift Card,5,2.44,Romance,1
+CUST_0728,44,Female,Standard,10.3,70,South America,Desktop,14.99,Credit Card,3,1.35,Romance,0
+CUST_0729,27,Female,Standard,45.8,45,Europe,Mobile,19.99,Crypto,2,4.49,Sci-Fi,0
+CUST_0730,43,Female,Basic,98.8,31,Asia,TV,14.99,Debit Card,4,2.8,Sci-Fi,0
+CUST_0731,36,Female,Basic,101.5,14,Asia,Mobile,14.99,Credit Card,3,4.9,Sci-Fi,0
+CUST_0732,56,Male,Basic,64.4,43,Asia,Mobile,14.99,PayPal,1,4.09,Action,0
+CUST_0733,20,Male,Basic,68.5,16,Oceania,Laptop,19.99,PayPal,6,2.87,Documentary,0
+CUST_0734,62,Female,Standard,40.8,40,Africa,Laptop,19.99,Debit Card,5,4.75,Documentary,1
+CUST_0735,30,Female,Standard,43.9,53,Oceania,TV,9.99,Gift Card,2,2.62,Horror,0
+CUST_0736,67,Female,Standard,7.2,43,North America,Tablet,19.99,Gift Card,6,4.46,Action,0
+CUST_0737,45,Female,Premium,29.3,4,South America,Laptop,14.99,Credit Card,3,1.92,Horror,0
+CUST_0738,37,Other,Premium,30.0,26,South America,Tablet,14.99,Gift Card,1,2.02,Horror,0
+CUST_0739,45,Male,Premium,159.1,86,Africa,Desktop,9.99,Debit Card,3,2.21,Horror,1
+CUST_0740,25,Male,Standard,28.2,77,North America,Laptop,19.99,Credit Card,3,2.82,Drama,0
+CUST_0741,58,Male,Standard,39.9,78,Africa,Laptop,14.99,Crypto,4,2.86,Horror,0
+CUST_0742,56,Male,Standard,38.1,42,South America,TV,9.99,Gift Card,6,2.58,Romance,0
+CUST_0743,18,Female,Basic,50.6,30,Oceania,Tablet,9.99,Gift Card,4,1.67,Comedy,0
+CUST_0744,20,Male,Basic,69.0,16,Asia,Laptop,14.99,Credit Card,3,4.65,Romance,1
+CUST_0745,30,Female,Premium,12.7,82,South America,Laptop,14.99,PayPal,1,3.03,Romance,0
+CUST_0746,45,Male,Premium,37.6,53,Europe,TV,19.99,Gift Card,2,2.16,Documentary,1
+CUST_0747,66,Female,Basic,87.4,61,Asia,TV,9.99,Debit Card,2,3.33,Drama,0
+CUST_0748,42,Female,Standard,31.1,86,South America,Tablet,14.99,Gift Card,6,3.89,Horror,1
+CUST_0749,50,Male,Premium,16.3,31,Oceania,Desktop,9.99,Crypto,5,4.81,Documentary,0
+CUST_0750,55,Female,Basic,53.2,39,Africa,Desktop,19.99,Gift Card,5,2.6,Action,1
+CUST_0751,70,Male,Basic,86.8,12,Asia,Mobile,14.99,PayPal,2,0.74,Action,0
+CUST_0752,23,Male,Premium,3.3,83,Oceania,Laptop,19.99,Gift Card,3,2.32,Documentary,0
+CUST_0753,61,Male,Standard,75.0,34,North America,Tablet,9.99,Credit Card,3,2.5,Comedy,0
+CUST_0754,62,Male,Basic,86.2,4,Europe,Laptop,19.99,Gift Card,4,4.51,Documentary,0
+CUST_0755,49,Male,Standard,31.0,72,Asia,Tablet,19.99,PayPal,6,2.1,Documentary,0
+CUST_0756,62,Female,Premium,204.6,28,Africa,Tablet,9.99,Credit Card,4,4.78,Drama,0
+CUST_0757,64,Female,Standard,77.3,69,North America,Tablet,19.99,Debit Card,5,2.53,Action,1
+CUST_0758,38,Female,Basic,74.3,24,Oceania,Laptop,9.99,Credit Card,2,4.87,Action,0
+CUST_0759,33,Male,Basic,68.9,21,Europe,TV,14.99,Crypto,3,0.24,Horror,1
+CUST_0760,38,Female,Standard,8.2,65,Africa,Laptop,9.99,Credit Card,2,4.51,Romance,1
+CUST_0761,28,Male,Standard,12.2,44,Oceania,Tablet,9.99,Debit Card,1,4.67,Documentary,0
+CUST_0762,54,Male,Premium,31.2,68,Oceania,Mobile,14.99,Gift Card,2,4.81,Documentary,0
+CUST_0763,53,Female,Basic,15.3,90,Asia,Desktop,9.99,Credit Card,1,0.26,Comedy,0
+CUST_0764,52,Male,Premium,26.8,88,Asia,Tablet,14.99,Credit Card,4,1.02,Sci-Fi,0
+CUST_0765,36,Female,Basic,109.7,71,Africa,Mobile,14.99,Credit Card,4,3.34,Sci-Fi,0
+CUST_0766,37,Female,Basic,87.0,0,South America,TV,9.99,Credit Card,5,0.32,Action,1
+CUST_0767,35,Male,Basic,49.7,83,South America,Tablet,19.99,Debit Card,2,0.51,Comedy,0
+CUST_0768,64,Male,Basic,97.6,43,Oceania,Mobile,19.99,PayPal,2,1.26,Drama,0
+CUST_0769,58,Male,Standard,76.6,86,Asia,Tablet,14.99,PayPal,1,2.66,Horror,0
+CUST_0770,66,Female,Standard,28.0,74,Europe,Laptop,19.99,Credit Card,4,2.82,Comedy,1
+CUST_0771,31,Male,Basic,11.2,38,Europe,Mobile,19.99,Debit Card,1,0.36,Action,0
+CUST_0772,32,Male,Standard,36.1,53,Oceania,Laptop,9.99,Debit Card,4,1.02,Drama,0
+CUST_0773,48,Male,Basic,66.6,87,Asia,Laptop,14.99,Credit Card,1,2.6,Documentary,0
+CUST_0774,18,Female,Premium,28.7,74,Africa,Mobile,14.99,Crypto,4,3.05,Drama,0
+CUST_0775,70,Male,Premium,54.9,28,Africa,Desktop,9.99,Credit Card,1,0.91,Romance,1
+CUST_0776,20,Male,Basic,5.0,53,Africa,Mobile,19.99,Crypto,4,2.11,Comedy,1
+CUST_0777,33,Female,Standard,68.9,89,Europe,Desktop,14.99,Credit Card,6,4.54,Action,0
+CUST_0778,40,Female,Basic,83.8,15,Asia,Tablet,19.99,Crypto,1,4.99,Comedy,0
+CUST_0779,28,Male,Basic,61.4,19,Asia,Tablet,14.99,Crypto,2,4.94,Documentary,0
+CUST_0780,29,Male,Basic,171.0,45,Europe,Mobile,14.99,Credit Card,5,4.43,Sci-Fi,0
+CUST_0781,27,Male,Premium,87.6,66,Africa,Tablet,14.99,Crypto,6,2.09,Documentary,0
+CUST_0782,49,Female,Standard,116.7,64,Africa,TV,14.99,Gift Card,6,3.5,Action,0
+CUST_0783,33,Male,Basic,135.6,57,Oceania,Laptop,19.99,PayPal,1,2.2,Romance,0
+CUST_0784,25,Female,Premium,80.8,52,South America,Laptop,19.99,Debit Card,5,3.31,Horror,1
+CUST_0785,55,Female,Standard,56.1,0,North America,Desktop,19.99,Crypto,2,1.69,Drama,0
+CUST_0786,29,Female,Premium,0.3,80,South America,Tablet,19.99,Crypto,6,3.11,Drama,1
+CUST_0787,41,Male,Standard,31.4,65,Asia,Desktop,9.99,Debit Card,2,2.71,Documentary,0
+CUST_0788,45,Female,Standard,42.3,28,Asia,Laptop,14.99,Crypto,4,0.32,Comedy,0
+CUST_0789,70,Female,Basic,18.1,83,Asia,Laptop,14.99,Debit Card,5,4.0,Sci-Fi,1
+CUST_0790,25,Female,Basic,19.1,69,South America,Tablet,14.99,Credit Card,3,0.26,Comedy,0
+CUST_0791,45,Male,Premium,162.4,7,North America,TV,9.99,Gift Card,4,1.61,Romance,0
+CUST_0792,53,Other,Basic,111.1,28,Oceania,TV,19.99,Gift Card,5,0.23,Horror,0
+CUST_0793,43,Male,Premium,94.6,50,South America,Tablet,14.99,PayPal,1,2.01,Comedy,0
+CUST_0794,25,Male,Standard,26.0,32,North America,Tablet,19.99,Crypto,1,0.5,Drama,1
+CUST_0795,67,Male,Basic,0.7,2,Africa,Desktop,19.99,PayPal,2,4.58,Sci-Fi,1
+CUST_0796,45,Female,Basic,4.2,59,Africa,Tablet,9.99,Credit Card,6,2.2,Comedy,0
+CUST_0797,45,Male,Basic,18.7,34,Asia,TV,9.99,Gift Card,3,2.41,Sci-Fi,0
+CUST_0798,54,Male,Premium,0.8,68,Europe,Tablet,19.99,Credit Card,1,1.88,Horror,0
+CUST_0799,58,Male,Standard,0.9,90,Asia,Desktop,14.99,Credit Card,5,3.21,Drama,0
+CUST_0800,53,Male,Basic,124.2,75,Europe,Desktop,14.99,Crypto,6,3.97,Sci-Fi,0
+CUST_0801,44,Female,Basic,61.2,83,North America,Desktop,9.99,Credit Card,6,3.31,Comedy,0
+CUST_0802,34,Female,Basic,18.5,19,Africa,Desktop,9.99,Gift Card,5,3.79,Drama,0
+CUST_0803,26,Male,Standard,7.1,72,South America,Mobile,9.99,PayPal,6,4.55,Documentary,0
+CUST_0804,50,Male,Basic,35.8,38,Europe,Tablet,9.99,Gift Card,1,4.35,Documentary,0
+CUST_0805,70,Female,Premium,0.3,3,North America,Laptop,9.99,Crypto,5,3.44,Romance,0
+CUST_0806,37,Male,Basic,139.4,18,Africa,Tablet,9.99,Gift Card,5,1.23,Documentary,0
+CUST_0807,30,Male,Basic,26.8,90,South America,Mobile,9.99,Debit Card,2,3.26,Comedy,1
+CUST_0808,45,Other,Standard,25.7,44,Europe,Desktop,14.99,PayPal,3,2.63,Horror,1
+CUST_0809,65,Female,Standard,24.8,42,Asia,Mobile,9.99,Debit Card,2,3.64,Drama,0
+CUST_0810,46,Male,Premium,3.6,12,Asia,TV,9.99,Debit Card,3,4.2,Sci-Fi,0
+CUST_0811,30,Female,Standard,50.9,12,Asia,TV,14.99,Crypto,5,3.77,Action,1
+CUST_0812,63,Male,Basic,66.0,59,North America,Tablet,14.99,Credit Card,6,4.26,Documentary,1
+CUST_0813,52,Female,Standard,56.4,56,Asia,Tablet,19.99,Debit Card,3,0.51,Documentary,1
+CUST_0814,23,Male,Basic,7.5,85,Oceania,Laptop,9.99,Gift Card,5,0.35,Action,0
+CUST_0815,35,Male,Basic,43.2,51,Africa,Laptop,9.99,Credit Card,5,1.44,Sci-Fi,1
+CUST_0816,68,Male,Premium,42.1,52,North America,TV,9.99,Gift Card,2,4.52,Sci-Fi,0
+CUST_0817,22,Female,Premium,101.4,85,South America,Desktop,9.99,Gift Card,2,4.15,Action,0
+CUST_0818,64,Female,Premium,23.8,42,Asia,Mobile,19.99,Credit Card,6,3.48,Sci-Fi,1
+CUST_0819,42,Male,Standard,23.2,82,Africa,Laptop,14.99,Credit Card,4,3.56,Comedy,0
+CUST_0820,19,Male,Standard,48.2,71,Europe,Laptop,14.99,Gift Card,1,3.69,Sci-Fi,1
+CUST_0821,27,Female,Basic,50.1,71,Asia,Desktop,9.99,Crypto,4,4.72,Drama,0
+CUST_0822,47,Male,Basic,31.7,41,Africa,Desktop,9.99,PayPal,4,4.19,Sci-Fi,1
+CUST_0823,67,Male,Premium,29.3,89,Oceania,Tablet,9.99,PayPal,6,3.19,Documentary,0
+CUST_0824,62,Other,Basic,34.1,25,Europe,Mobile,19.99,Crypto,3,3.4,Horror,1
+CUST_0825,22,Male,Premium,98.7,22,Oceania,Desktop,19.99,Credit Card,6,1.23,Comedy,0
+CUST_0826,50,Female,Standard,30.9,42,South America,Laptop,14.99,Gift Card,6,3.36,Comedy,0
+CUST_0827,18,Other,Basic,140.6,76,Africa,Laptop,9.99,PayPal,5,2.24,Sci-Fi,0
+CUST_0828,35,Male,Standard,35.1,27,Oceania,TV,9.99,Gift Card,5,0.93,Horror,0
+CUST_0829,49,Male,Standard,149.0,8,South America,Desktop,9.99,Crypto,5,4.07,Horror,0
+CUST_0830,64,Male,Basic,89.4,19,Africa,Tablet,9.99,Gift Card,1,2.65,Romance,0
+CUST_0831,66,Female,Premium,22.5,55,Africa,Mobile,19.99,Crypto,3,4.89,Horror,0
+CUST_0832,28,Female,Standard,99.6,82,Oceania,Tablet,14.99,Credit Card,3,1.55,Sci-Fi,0
+CUST_0833,38,Female,Basic,5.8,38,Africa,Laptop,14.99,Crypto,5,2.51,Sci-Fi,0
+CUST_0834,43,Male,Standard,129.5,50,Asia,Tablet,19.99,Crypto,4,2.35,Action,1
+CUST_0835,42,Female,Premium,49.9,11,Africa,Laptop,9.99,PayPal,1,0.78,Documentary,0
+CUST_0836,39,Female,Basic,2.8,78,North America,Laptop,14.99,Gift Card,4,2.25,Romance,0
+CUST_0837,44,Female,Premium,51.7,54,South America,Laptop,14.99,PayPal,2,1.58,Sci-Fi,0
+CUST_0838,66,Female,Basic,183.0,77,Africa,Laptop,19.99,Debit Card,3,0.97,Action,0
+CUST_0839,30,Female,Premium,3.6,10,North America,Laptop,9.99,Crypto,3,1.55,Romance,0
+CUST_0840,50,Female,Standard,40.4,25,Africa,TV,14.99,Debit Card,4,1.32,Documentary,0
+CUST_0841,51,Female,Basic,68.9,41,Africa,Tablet,9.99,PayPal,1,3.72,Romance,1
+CUST_0842,58,Male,Basic,83.1,26,Oceania,TV,14.99,Gift Card,3,0.35,Action,0
+CUST_0843,52,Male,Premium,26.7,10,Asia,TV,19.99,PayPal,4,3.16,Drama,0
+CUST_0844,18,Female,Standard,11.4,37,South America,Desktop,9.99,Gift Card,6,3.85,Sci-Fi,0
+CUST_0845,38,Male,Standard,2.2,42,Asia,Desktop,19.99,Gift Card,6,2.51,Documentary,0
+CUST_0846,65,Female,Basic,43.3,18,Europe,Desktop,14.99,Credit Card,1,4.67,Comedy,0
+CUST_0847,23,Other,Premium,30.2,63,Oceania,Mobile,19.99,Crypto,4,3.6,Documentary,1
+CUST_0848,45,Female,Standard,148.5,5,Oceania,Desktop,19.99,PayPal,6,3.79,Documentary,0
+CUST_0849,34,Male,Premium,3.1,45,Asia,Tablet,19.99,Gift Card,1,1.15,Documentary,0
+CUST_0850,22,Male,Basic,57.8,41,Oceania,TV,14.99,PayPal,5,3.93,Drama,0
+CUST_0851,48,Male,Standard,1.3,64,Asia,Tablet,9.99,PayPal,1,4.19,Sci-Fi,1
+CUST_0852,22,Female,Standard,9.4,71,Oceania,Desktop,19.99,Gift Card,2,1.93,Action,0
+CUST_0853,55,Female,Basic,30.2,58,Africa,Mobile,9.99,Debit Card,5,1.22,Sci-Fi,0
+CUST_0854,20,Female,Standard,30.3,51,Asia,Mobile,14.99,Crypto,4,2.05,Comedy,0
+CUST_0855,70,Male,Basic,57.9,46,Asia,TV,9.99,Crypto,5,3.75,Action,0
+CUST_0856,40,Female,Standard,120.5,6,North America,Tablet,19.99,Credit Card,5,2.2,Romance,1
+CUST_0857,54,Female,Standard,50.9,10,Oceania,Laptop,19.99,Credit Card,4,3.74,Romance,0
+CUST_0858,70,Male,Basic,153.5,60,Oceania,Tablet,19.99,Credit Card,4,0.75,Romance,0
+CUST_0859,54,Female,Standard,106.7,67,Asia,Desktop,19.99,Crypto,6,4.07,Action,1
+CUST_0860,27,Male,Standard,43.9,24,Africa,Laptop,19.99,Debit Card,2,1.42,Horror,0
+CUST_0861,27,Male,Basic,89.7,11,Africa,Mobile,19.99,Crypto,4,1.39,Drama,0
+CUST_0862,36,Female,Premium,51.4,25,South America,TV,14.99,Crypto,3,3.03,Horror,0
+CUST_0863,34,Male,Premium,4.1,11,Africa,TV,14.99,Crypto,3,0.54,Sci-Fi,0
+CUST_0864,38,Female,Standard,67.5,42,Oceania,Mobile,14.99,Crypto,2,0.33,Romance,0
+CUST_0865,31,Female,Basic,5.0,50,North America,Desktop,9.99,Debit Card,1,1.45,Drama,1
+CUST_0866,26,Female,Premium,45.1,36,Asia,Mobile,9.99,Credit Card,1,2.78,Action,0
+CUST_0867,63,Male,Standard,60.6,45,Europe,Desktop,14.99,PayPal,3,4.56,Romance,0
+CUST_0868,18,Female,Basic,3.4,52,North America,Laptop,9.99,Credit Card,4,4.26,Action,1
+CUST_0869,68,Female,Standard,13.1,87,Europe,Mobile,9.99,Credit Card,2,2.55,Drama,0
+CUST_0870,62,Female,Standard,123.7,79,North America,Desktop,19.99,PayPal,1,0.38,Action,0
+CUST_0871,30,Male,Standard,47.9,12,Africa,Laptop,19.99,Crypto,1,2.77,Action,0
+CUST_0872,21,Male,Standard,14.1,88,Oceania,Mobile,9.99,Debit Card,5,3.58,Comedy,1
+CUST_0873,18,Female,Standard,58.7,53,Europe,TV,9.99,Debit Card,3,1.83,Sci-Fi,1
+CUST_0874,66,Male,Premium,45.4,56,North America,Mobile,14.99,Credit Card,4,0.73,Horror,1
+CUST_0875,57,Female,Basic,34.8,3,Oceania,Tablet,9.99,PayPal,2,1.54,Horror,1
+CUST_0876,49,Female,Standard,186.9,74,Europe,Mobile,19.99,Gift Card,1,3.9,Horror,0
+CUST_0877,51,Female,Premium,57.5,48,Asia,Tablet,9.99,Crypto,5,1.89,Documentary,0
+CUST_0878,45,Female,Standard,23.5,6,North America,Laptop,14.99,Credit Card,3,4.1,Comedy,1
+CUST_0879,48,Female,Standard,80.5,10,Asia,Mobile,19.99,Debit Card,3,1.73,Romance,0
+CUST_0880,25,Female,Standard,108.0,53,Africa,Laptop,19.99,PayPal,2,0.99,Romance,0
+CUST_0881,56,Female,Standard,6.7,86,Asia,Laptop,19.99,PayPal,1,2.29,Romance,0
+CUST_0882,43,Female,Premium,11.2,44,Asia,Desktop,19.99,Credit Card,2,2.37,Horror,0
+CUST_0883,51,Male,Standard,12.2,22,South America,Laptop,9.99,Gift Card,2,0.28,Sci-Fi,1
+CUST_0884,20,Male,Premium,58.8,27,North America,Laptop,14.99,Debit Card,6,0.76,Horror,0
+CUST_0885,67,Female,Basic,46.2,56,Africa,Mobile,9.99,Credit Card,5,1.09,Sci-Fi,0
+CUST_0886,29,Male,Basic,48.2,25,Asia,Mobile,9.99,Gift Card,3,0.75,Comedy,1
+CUST_0887,18,Male,Standard,141.3,24,Oceania,TV,19.99,PayPal,6,1.84,Sci-Fi,0
+CUST_0888,61,Male,Basic,74.8,53,Europe,Desktop,14.99,Crypto,4,4.83,Action,0
+CUST_0889,22,Female,Basic,6.8,28,Asia,Laptop,19.99,Debit Card,3,2.64,Horror,0
+CUST_0890,47,Female,Basic,21.3,82,Africa,Desktop,9.99,Debit Card,3,3.21,Romance,1
+CUST_0891,47,Female,Basic,28.6,35,Asia,Tablet,9.99,Gift Card,5,1.91,Action,1
+CUST_0892,34,Female,Basic,25.2,13,Europe,Laptop,19.99,Credit Card,4,1.75,Horror,1
+CUST_0893,65,Female,Premium,55.3,77,Africa,Desktop,9.99,PayPal,1,0.31,Drama,0
+CUST_0894,64,Male,Basic,111.2,34,North America,TV,9.99,Gift Card,4,2.6,Documentary,0
+CUST_0895,40,Female,Standard,18.3,29,Africa,TV,19.99,Crypto,1,2.52,Horror,1
+CUST_0896,32,Male,Premium,40.1,16,North America,Laptop,9.99,Crypto,4,0.96,Drama,1
+CUST_0897,54,Female,Premium,77.9,66,Africa,Tablet,14.99,Crypto,2,3.87,Comedy,0
+CUST_0898,38,Female,Basic,26.9,79,Europe,TV,19.99,Gift Card,4,2.56,Drama,0
+CUST_0899,31,Male,Premium,9.2,29,Europe,TV,14.99,PayPal,6,1.83,Comedy,1
+CUST_0900,19,Male,Standard,32.2,44,Africa,Tablet,9.99,Debit Card,6,0.91,Horror,1
+CUST_0901,28,Male,Standard,2.8,78,Asia,Desktop,9.99,Credit Card,5,2.85,Comedy,1
+CUST_0902,68,Male,Standard,142.7,88,Europe,TV,19.99,Debit Card,1,3.81,Drama,1
+CUST_0903,56,Male,Premium,3.9,50,North America,Mobile,9.99,PayPal,3,1.55,Sci-Fi,0
+CUST_0904,55,Female,Basic,28.9,46,North America,TV,19.99,Debit Card,5,1.25,Documentary,0
+CUST_0905,51,Female,Standard,37.7,52,Oceania,Desktop,19.99,Gift Card,6,2.71,Action,0
+CUST_0906,55,Female,Standard,211.0,63,South America,Desktop,19.99,Crypto,6,0.95,Action,0
+CUST_0907,67,Female,Premium,9.1,37,South America,Laptop,19.99,PayPal,1,3.4,Documentary,0
+CUST_0908,51,Female,Premium,6.1,63,South America,Mobile,19.99,PayPal,6,3.11,Romance,0
+CUST_0909,35,Female,Basic,0.4,86,North America,Desktop,14.99,Debit Card,6,0.62,Action,0
+CUST_0910,47,Male,Premium,8.5,88,Oceania,Tablet,19.99,Gift Card,1,0.38,Horror,0
+CUST_0911,32,Female,Basic,11.6,6,South America,Mobile,14.99,Debit Card,6,3.18,Romance,0
+CUST_0912,44,Male,Basic,49.8,21,South America,Mobile,9.99,Debit Card,3,1.61,Horror,0
+CUST_0913,68,Other,Basic,12.4,80,Africa,Tablet,19.99,PayPal,2,0.61,Drama,0
+CUST_0914,51,Female,Basic,1.0,81,Africa,TV,9.99,Debit Card,5,3.85,Drama,0
+CUST_0915,69,Female,Standard,87.6,40,Africa,Tablet,19.99,Crypto,3,1.71,Romance,0
+CUST_0916,55,Male,Basic,22.8,73,Asia,Tablet,14.99,Debit Card,3,2.41,Romance,1
+CUST_0917,50,Female,Basic,21.8,9,South America,TV,14.99,Crypto,2,1.34,Romance,0
+CUST_0918,41,Female,Premium,18.0,56,Asia,TV,14.99,PayPal,5,3.21,Romance,0
+CUST_0919,32,Male,Premium,185.2,6,Oceania,TV,9.99,Gift Card,3,1.65,Comedy,0
+CUST_0920,47,Male,Premium,9.3,49,North America,TV,19.99,Crypto,6,4.85,Sci-Fi,0
+CUST_0921,59,Female,Premium,114.3,90,South America,TV,9.99,Gift Card,2,3.57,Romance,0
+CUST_0922,68,Male,Standard,75.0,51,North America,Tablet,14.99,Gift Card,5,0.86,Sci-Fi,1
+CUST_0923,34,Female,Basic,4.0,32,Africa,Laptop,9.99,Crypto,4,2.2,Romance,1
+CUST_0924,22,Male,Basic,216.1,0,South America,Laptop,14.99,PayPal,1,2.05,Drama,0
+CUST_0925,46,Male,Standard,15.8,52,Europe,Desktop,14.99,Credit Card,6,2.76,Horror,0
+CUST_0926,21,Female,Basic,5.2,59,Asia,Laptop,14.99,Gift Card,2,4.24,Sci-Fi,1
+CUST_0927,27,Male,Standard,88.4,33,Asia,Laptop,19.99,Gift Card,1,3.0,Drama,1
+CUST_0928,34,Female,Basic,61.3,3,South America,Tablet,19.99,PayPal,4,0.5,Action,0
+CUST_0929,27,Male,Basic,48.0,16,Africa,TV,14.99,PayPal,3,3.35,Comedy,0
+CUST_0930,34,Male,Standard,8.5,3,Asia,TV,9.99,Debit Card,3,0.24,Comedy,0
+CUST_0931,37,Female,Standard,32.6,42,Africa,Tablet,9.99,PayPal,5,3.94,Horror,0
+CUST_0932,41,Female,Standard,75.8,89,Oceania,Laptop,19.99,Gift Card,2,3.4,Romance,0
+CUST_0933,22,Female,Standard,18.1,3,North America,Tablet,14.99,Crypto,2,1.68,Drama,0
+CUST_0934,51,Female,Basic,18.7,0,Europe,Desktop,9.99,Credit Card,5,1.6,Action,0
+CUST_0935,23,Female,Basic,0.2,70,North America,TV,14.99,Debit Card,1,4.03,Drama,0
+CUST_0936,70,Male,Premium,9.6,49,North America,Mobile,9.99,Crypto,3,3.96,Romance,1
+CUST_0937,19,Male,Standard,104.1,72,Oceania,Desktop,19.99,Credit Card,3,1.89,Romance,1
+CUST_0938,30,Female,Basic,29.1,60,Asia,Desktop,14.99,Credit Card,2,1.63,Documentary,0
+CUST_0939,60,Female,Premium,207.5,34,Europe,Tablet,14.99,Credit Card,2,2.89,Drama,1
+CUST_0940,60,Female,Basic,25.2,7,Asia,Laptop,9.99,Crypto,5,0.24,Horror,0
+CUST_0941,65,Male,Standard,62.8,23,South America,TV,9.99,Debit Card,4,0.6,Drama,1
+CUST_0942,28,Male,Basic,16.6,82,North America,Mobile,9.99,Debit Card,1,0.81,Comedy,0
+CUST_0943,68,Female,Standard,22.6,35,South America,Desktop,14.99,Credit Card,6,1.09,Action,0
+CUST_0944,64,Female,Standard,10.6,49,Africa,Mobile,19.99,Crypto,4,2.66,Sci-Fi,0
+CUST_0945,40,Female,Basic,21.3,42,North America,Laptop,19.99,Credit Card,4,4.96,Horror,0
+CUST_0946,33,Female,Premium,39.6,26,Asia,Laptop,9.99,PayPal,2,3.33,Documentary,1
+CUST_0947,48,Female,Standard,240.0,31,North America,Mobile,19.99,Debit Card,2,0.49,Action,0
+CUST_0948,28,Male,Basic,54.6,77,Africa,TV,9.99,Gift Card,2,2.72,Action,0
+CUST_0949,33,Male,Basic,11.1,17,Oceania,Laptop,19.99,Credit Card,4,2.58,Sci-Fi,0
+CUST_0950,25,Male,Basic,2.3,27,South America,Mobile,14.99,PayPal,1,0.89,Comedy,0
+CUST_0951,21,Male,Basic,6.8,28,South America,Desktop,9.99,Debit Card,2,4.62,Comedy,0
+CUST_0952,57,Female,Standard,41.3,15,Asia,Mobile,19.99,Crypto,3,2.32,Comedy,0
+CUST_0953,21,Male,Premium,72.4,46,North America,Mobile,14.99,Debit Card,1,4.97,Horror,1
+CUST_0954,42,Female,Standard,141.0,58,Asia,Tablet,19.99,Crypto,3,2.22,Drama,1
+CUST_0955,20,Male,Basic,0.8,30,Oceania,Laptop,14.99,Crypto,1,3.12,Action,1
+CUST_0956,49,Male,Basic,37.0,3,North America,TV,14.99,Credit Card,2,0.7,Drama,0
+CUST_0957,20,Male,Basic,31.8,36,North America,TV,19.99,Credit Card,6,2.38,Drama,0
+CUST_0958,44,Male,Standard,53.4,16,Asia,Tablet,19.99,Debit Card,5,1.35,Comedy,0
+CUST_0959,46,Female,Premium,41.0,38,Asia,TV,14.99,PayPal,2,4.21,Drama,0
+CUST_0960,49,Male,Basic,58.1,47,Africa,Mobile,14.99,Debit Card,4,3.96,Action,0
+CUST_0961,67,Female,Standard,53.7,45,Oceania,Tablet,14.99,Gift Card,6,4.16,Action,1
+CUST_0962,68,Male,Premium,6.2,89,Africa,Desktop,9.99,Crypto,4,3.67,Romance,0
+CUST_0963,36,Male,Standard,80.4,47,South America,Laptop,14.99,Crypto,1,4.2,Documentary,1
+CUST_0964,38,Male,Premium,6.6,38,North America,Laptop,9.99,Credit Card,4,1.16,Horror,1
+CUST_0965,22,Female,Standard,60.0,3,Asia,Laptop,14.99,PayPal,6,2.37,Drama,1
+CUST_0966,35,Female,Standard,26.9,29,North America,Mobile,9.99,Credit Card,6,3.52,Horror,1
+CUST_0967,45,Male,Standard,36.1,29,North America,Desktop,14.99,Gift Card,2,3.26,Horror,0
+CUST_0968,59,Male,Standard,116.8,21,Europe,Tablet,14.99,Debit Card,3,3.64,Horror,0
+CUST_0969,39,Female,Basic,110.3,74,South America,Tablet,14.99,Debit Card,2,1.28,Sci-Fi,0
+CUST_0970,38,Male,Basic,85.1,65,Europe,Laptop,19.99,PayPal,1,0.67,Romance,0
+CUST_0971,23,Male,Basic,35.7,11,North America,Desktop,19.99,Credit Card,4,4.6,Horror,0
+CUST_0972,18,Female,Standard,66.6,35,Asia,Desktop,14.99,Credit Card,3,2.89,Romance,0
+CUST_0973,22,Female,Basic,36.0,17,North America,Desktop,9.99,Gift Card,5,0.94,Action,0
+CUST_0974,58,Male,Premium,101.9,89,South America,TV,9.99,Debit Card,6,4.01,Sci-Fi,1
+CUST_0975,29,Female,Standard,25.8,52,Europe,TV,14.99,Credit Card,3,4.59,Drama,1
+CUST_0976,43,Female,Standard,175.7,70,Asia,Laptop,19.99,PayPal,3,1.01,Romance,0
+CUST_0977,63,Male,Basic,134.7,0,North America,Desktop,9.99,Debit Card,2,4.12,Documentary,0
+CUST_0978,51,Female,Premium,67.7,57,Oceania,Desktop,19.99,Gift Card,5,4.68,Horror,0
+CUST_0979,66,Female,Premium,16.4,89,South America,Tablet,9.99,PayPal,6,4.7,Sci-Fi,0
+CUST_0980,31,Male,Standard,7.1,86,South America,Tablet,14.99,Crypto,1,4.59,Documentary,1
+CUST_0981,43,Male,Basic,96.4,89,Oceania,Laptop,19.99,Gift Card,1,2.82,Action,0
+CUST_0982,62,Male,Standard,9.0,5,North America,Desktop,9.99,PayPal,3,1.91,Action,0
+CUST_0983,44,Female,Basic,96.3,69,South America,Laptop,14.99,Credit Card,3,0.23,Comedy,1
+CUST_0984,26,Male,Basic,33.7,43,Asia,Tablet,14.99,Crypto,4,0.49,Horror,1
+CUST_0985,43,Female,Premium,26.1,71,North America,Tablet,14.99,Gift Card,5,2.26,Comedy,0
+CUST_0986,64,Female,Standard,116.8,23,North America,TV,19.99,Credit Card,6,2.12,Sci-Fi,0
+CUST_0987,39,Male,Standard,46.3,85,Europe,Laptop,19.99,Crypto,3,1.09,Documentary,0
+CUST_0988,64,Female,Premium,43.0,18,South America,Laptop,14.99,Debit Card,4,2.1,Drama,0
+CUST_0989,47,Male,Standard,40.9,17,South America,Desktop,19.99,Credit Card,5,1.04,Comedy,0
+CUST_0990,60,Female,Standard,23.2,29,Oceania,Desktop,9.99,PayPal,6,4.27,Action,0
+CUST_0991,65,Female,Basic,77.0,41,Europe,TV,14.99,Gift Card,1,1.63,Horror,0
+CUST_0992,34,Male,Premium,14.6,32,Europe,Mobile,14.99,Crypto,4,3.07,Documentary,0
+CUST_0993,43,Male,Basic,139.8,73,South America,Mobile,19.99,Credit Card,5,2.61,Romance,0
+CUST_0994,53,Male,Premium,112.2,11,North America,Mobile,14.99,Debit Card,4,0.45,Sci-Fi,1
+CUST_0995,18,Male,Premium,20.6,26,Europe,Laptop,9.99,Gift Card,3,4.72,Sci-Fi,0
+CUST_0996,25,Male,Basic,65.4,38,Oceania,Laptop,19.99,Gift Card,2,2.73,Action,0
+CUST_0997,66,Male,Standard,42.6,8,Europe,Tablet,19.99,Credit Card,1,1.76,Romance,1
+CUST_0998,52,Other,Premium,20.6,20,Oceania,Laptop,14.99,Debit Card,3,0.96,Sci-Fi,0
+CUST_0999,69,Male,Standard,223.4,75,Europe,Laptop,14.99,Crypto,3,1.82,Drama,1
+CUST_1000,32,Male,Premium,1.3,28,Oceania,Laptop,14.99,Credit Card,5,0.3,Horror,0
