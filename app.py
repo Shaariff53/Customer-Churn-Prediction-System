@@ -270,7 +270,7 @@ if domain == "Telecom":
 
         input_final = input_df.reindex(columns=columns, fill_value=0)
 
-        with st.expander("Debug: model input"):
+        with st.expander("View model input"):
             st.write(input_final.T)
 
         churn_prob = model.predict_proba(input_final)[0][1]
@@ -391,7 +391,7 @@ elif domain == "Streaming (Netflix)":
         input_final[num_cols] = s_scaler.transform(input_final[num_cols])
 
         # Debug expander
-        with st.expander("Debug: model input"):
+        with st.expander("View model input"):
             st.write(input_final.T)
 
         # Predict
