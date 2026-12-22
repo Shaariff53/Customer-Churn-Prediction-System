@@ -1,128 +1,110 @@
-# 🔮 Customer Churn Rate Prediction System
+# Customer Churn Prediction System
 
-> **An end-to-end Machine Learning pipeline and interactive Streamlit web application designed to predict customer churn risk across multiple subscription-based industries (Telecom & Streaming).**
+An end-to-end machine learning project that estimates how likely a customer is to leave, for telecom and video-streaming subscriptions. It covers data exploration, feature engineering, model comparison and an interactive Streamlit dashboard.
 
-🚀 **Live App Demo**: [https://churnpredictor53.streamlit.app/](https://churnpredictor53.streamlit.app/)
+**Live demo:** <https://churnpredictor53.streamlit.app>
 
----
+Developed by Shaariff Mujtaba Bhatti during a data science internship at Tech Net Group (TNG).
 
-## 📌 Problem Statement
+## Problem
 
-Customer churn occurs when customers discontinue their subscription or service with a company. For subscription-based business models (such as Telecom providers and Streaming platforms), acquiring new customers costs significantly more than retaining existing ones. 
+Keeping a subscriber usually costs less than winning a new one, so it helps to know who is likely to leave and why. This project turns account and usage data into a churn probability that a retention team could act on.
 
-Predicting churn before it happens allows business operations and marketing teams to:
-* Identify high-risk customers early.
-* Deliver targeted retention offers and loyalty incentives.
-* Optimize marketing expenditure and boost Customer Lifetime Value (CLV).
+## Results
 
----
+### Telecom
 
-## ✨ Key Features
+Held-out test set of 1,409 customers (20%, stratified). Only 26.5% of customers churn, so F1 and ROC-AUC are more informative than accuracy.
 
-* **Multi-Domain Support**: Multi-niche predictor supporting **Telecom** and **Streaming (Netflix)** customer churn, with **Banking** planned for future updates.
-* **Interactive Streamlit Dashboard**: Clean, responsive web UI with sidebar expanders, real-time input validation, active profile previews, and instant prediction callouts.
-* **Risk Categorization**: Classifies customers into distinct risk bands (**High Risk**, **Moderate Risk**, **Low Risk**) alongside calculated churn probability percentages.
-* **Robust Feature Pipeline**: Handles data preprocessing, target leakage prevention, one-hot encoding, feature engineering (`avg_monthly_spend`, `tenure_groups`), and feature scaling (`StandardScaler`).
-* **Model Serialization**: Uses `joblib` for model, scaler, and column artifact persistence across app sessions.
+| Model | F1 (churn) | ROC-AUC | Accuracy |
+|---|---:|---:|---:|
+| **Random Forest (deployed)** | **0.617** | **0.842** | **76.2%** |
+| XGBoost | 0.616 | 0.828 | 75.3% |
+| Logistic Regression | 0.609 | 0.841 | 73.2% |
 
----
+The deployed model finds 72% of customers who churn, with 54% precision. The three models perform similarly. Contract length and internet service type were the strongest signals in both the exploratory analysis and the XGBoost feature importances.
 
-## 🛠️ Tech Stack
+### Streaming
 
-* **Programming Language**: Python 3.13
-* **Web Framework**: Streamlit
-* **Data Processing & Analysis**: Pandas, NumPy
-* **Machine Learning**: Scikit-Learn, XGBoost
-* **Model Persistence**: Joblib
-* **Data Visualization**: Matplotlib, Seaborn
+Held-out test set of 1,000 customers from a 5,000-row Kaggle dataset.
 
----
+| Model | F1 | ROC-AUC |
+|---|---:|---:|
+| **XGBoost (deployed)** | **0.993** | **1.000** |
+| Random Forest | 0.979 | 0.997 |
+| Logistic Regression | 0.890 | 0.966 |
 
-## 📊 Datasets Used
+> **Read these scores with caution.** Near-perfect results suggest synthetic data with an easily learned rule. They should not be expected on real customers.
 
-1. **Telecom Customer Churn Dataset (`telco.csv`)**: 
-   * Sourced from the IBM Telco Customer Churn dataset on Kaggle ([Telco Dataset Link](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)).
-   * Contains demographic info, account contracts, payment methods, and subscribed services for 7,043 customers.
-2. **Netflix Customer Churn Dataset (`netflix_customer_churn.csv`)**: 
-   * Sourced from Kaggle Netflix Customer Churn dataset ([Netflix Dataset Link](https://www.kaggle.com/datasets)).
-   * Simulates user watch hours, login frequency, plan tiers, devices, and profile parameters.
+## How it works
 
----
+```mermaid
+flowchart LR
+    A[Raw CSV] --> B[Clean and explore]
+    B --> C[Encode categories and add features]
+    C --> D[Stratified split, then scale]
+    D --> E[Compare 3 models]
+    E --> F[Save model, scaler and columns]
+    F --> G[Streamlit dashboard]
+```
 
-## 📈 Model Performance & Results
+- **Feature engineering:** `avg_monthly_spend` and tenure groups for the telecom data
+- **Class imbalance:** class weights, or `scale_pos_weight` for XGBoost, in the telecom models
+- **Leakage control:** the target and identifiers are removed, and the scaler is fitted on training data only
+- **Consistent inference:** the app aligns user input to the saved training columns before scaling and predicting
 
-Model performance evaluated during training and hyperparameter selection:
+## Run locally
 
-| Domain | Machine Learning Model | F1-Score | ROC-AUC | Accuracy |
-| :--- | :--- | :---: | :---: | :---: |
-| **Telecom** | **Random Forest Classifier** | **0.617** | **0.842** | **80.2%** |
-| **Telecom** | XGBoost Classifier | 0.598 | 0.835 | 79.5% |
-| **Telecom** | Logistic Regression | 0.584 | 0.829 | 78.8% |
-| **Streaming** | **Random Forest Classifier** | **0.642** | **0.865** | **82.1%** |
+Use **Python 3.10 to 3.13**. The saved models need scikit-learn 1.6.1, which is pinned in `requirements.txt`.
 
----
-
-## 🚀 How to Run Locally
-
-### 1. Clone the Repository
 ```bash
 git clone https://github.com/Shaariff53/Customer-Churn-Prediction-System.git
 cd Customer-Churn-Prediction-System
-```
-
-### 2. Set Up a Virtual Environment (Optional but Recommended)
-```bash
-# Windows
-python -m venv .venv
-.venv\Scripts\activate
-
-# macOS / Linux
 python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Install Dependencies
-```bash
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-### 4. Launch the Streamlit Dashboard
-```bash
 streamlit run app.py
 ```
-Open your browser at `http://localhost:8501`.
 
----
+Open <http://localhost:8501>, choose an industry, adjust the customer profile and select **Predict Churn Risk**.
 
-## 📂 Project Structure
+### Tests
 
-```
-Customer-Churn-Prediction-System/
-├── app.py                                   # Streamlit Web Application
-├── Customer Churn Rate Prediction System.ipynb # Data Preprocessing, EDA & Model Training Notebook
-├── telco.csv                                # Raw Telecom Churn Dataset
-├── netflix_customer_churn.csv               # Raw Netflix Churn Dataset
-├── telecom_churn_model.pkl                  # Saved Telecom Random Forest Model
-├── telecom_scaler.pkl                       # Saved Telecom StandardScaler
-├── telecom_model_columns.pkl                # Saved Telecom Model Feature Columns List
-├── streaming_churn_model.pkl                # Saved Streaming Random Forest Model
-├── streaming_scaler.pkl                     # Saved Streaming StandardScaler
-├── streaming_model_columns.pkl              # Saved Streaming Model Feature Columns List
-├── requirements.txt                         # Python Dependencies List
-├── .gitignore                               # Git Ignore Configuration
-└── README.md                                # Project Documentation
+```bash
+pip install -r requirements-dev.txt
+pytest
 ```
 
----
+The tests recompute the telecom metrics above from `telco.csv` and run a prediction through the dashboard for each industry.
 
-## ⚠️ Prototype Disclaimer
+## Project structure
 
-> **Note**: This repository represents a **prototype and learning project** developed to demonstrate end-to-end machine learning modeling, data leakage remediation, feature engineering, and web application deployment. It is intended for demonstration and portfolio purposes.
+```text
+├── app.py                                         # Streamlit dashboard
+├── Customer Churn Rate Prediction System.ipynb    # Exploration, training and evaluation
+├── telco.csv                                      # Telecom dataset (7,043 customers)
+├── netflix_customer_churn.csv                     # Sample streaming data (see limitations)
+├── telecom_*.pkl, streaming_*.pkl                 # Saved models, scalers and column lists
+├── tests/test_app.py
+├── requirements.txt                               # App dependencies
+└── requirements-dev.txt                           # Notebook and test dependencies
+```
 
----
+## Data
 
-## 👨‍💻 Credit & Author
+- **Telecom:** [IBM Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+- **Streaming:** a Netflix-style customer churn dataset from Kaggle
 
-Developed by **Shaariff Mujtaba Bhatti**  
-*Data Science Intern at TNG (Tech Net Group)*  
-* GitHub: [@Shaariff53](https://github.com/Shaariff53)
+## Limitations
+
+- **The streaming CSV here is not the training data.** The notebook used a 5,000-row file, while this repository contains a different 1,000-row file with other values and churn rate. The streaming scores come from the saved notebook output and cannot be reproduced from the included file.
+- The notebook was written in Google Colab, so its Google Drive paths must be changed to run it locally.
+- The 50% decision threshold was not tuned to the cost of missed churners or unnecessary offers.
+- This is a learning project, not a production system.
+
+## Next steps
+
+- Restore the original streaming dataset and make training reproducible as a script
+- Use cross-validation and tune the decision threshold
+- Explain individual predictions with SHAP
+- Add the banking module shown as "Coming Soon" in the app
