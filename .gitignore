@@ -30,3 +30,6 @@ Thumbs.db
 # Logs & Temporary Files
 *.log
 *.tmp
+
+# Tests
+.pytest_cache/
